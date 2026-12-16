@@ -95,8 +95,8 @@ Caso utilize os dados ou protocolos deste repositório, por favor cite o artigo 
 ```bibtex
 @unpublished{machadojunior2026rsl,
   author = {Machado Junior, Valter and Hrysyk, Lucas Rennan Miranda},
-  title  = {M{\'e}tricas de Grafos e Otimiza{\c{c}}{\~a}o Combinat{\'o}ria Aplicadas {\`a} Resili{\^e}ncia e Aloca{\c{c}}{\~a}o de Recursos em Malhas Rodovi{\'a}rias: Uma Revis{\~a}o Sistem{\'a}tica da Literatura},
-  note   = {Programa de P{\'o}s-Gradua{\c{c}}{\~a}o em Ci{\^e}ncia da Computa{\c{c}}{\~a}o, Universidade Tecnol{\'o}gica Federal do Paran{\'a} (UTFPR), Campo Mour{\~a}o},
+  title  = {Métricas de Grafos e Otimização Combinatória Aplicadas à Resiliência e Alocação de Recursos em Malhas Rodoviárias: Uma Revisão Sistemática da Literatura},
+  note   = {Programa de Pós-Graduação em Ciência da Computação (PPGCC), Universidade Tecnológica Federal do Paraná (UTFPR), Campo Mourão – PR, Brasil},
   year   = {2026}
 }
 ```
