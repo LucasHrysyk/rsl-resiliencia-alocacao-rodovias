@@ -1,0 +1,1534 @@
+created_at,user_id,user_email,article_id,key,value
+2026-11-21T17:31:18.069Z,1720060,valterjunior@alunos.utfpr.edu.br,778154355,note-30030505,1
+2026-11-21T17:31:27.203Z,1720060,valterjunior@alunos.utfpr.edu.br,778154355,included,-1
+2026-11-21T17:35:10.012Z,1720060,valterjunior@alunos.utfpr.edu.br,778154355,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-21T17:35:10.097Z,1720060,valterjunior@alunos.utfpr.edu.br,778154355,included,-1
+2026-11-21T17:35:57.529Z,1720060,valterjunior@alunos.utfpr.edu.br,778154355,"""__EXR__E2 road safety without network""",1
+2026-11-21T17:35:57.539Z,1720060,valterjunior@alunos.utfpr.edu.br,778154355,included,-1
+2026-11-21T17:36:14.386Z,1720060,valterjunior@alunos.utfpr.edu.br,778154208,"""__EXR__E3 no model or metric""",1
+2026-11-21T17:36:14.399Z,1720060,valterjunior@alunos.utfpr.edu.br,778154208,included,-1
+2026-11-21T17:36:28.457Z,1720060,valterjunior@alunos.utfpr.edu.br,778154185,"""__EXR__E4 full text unavailable""",1
+2026-11-21T17:36:28.467Z,1720060,valterjunior@alunos.utfpr.edu.br,778154185,included,-1
+2026-11-21T17:36:42.233Z,1720060,valterjunior@alunos.utfpr.edu.br,778154204,"""__EXR__E5 duplicate""",1
+2026-11-21T17:36:42.245Z,1720060,valterjunior@alunos.utfpr.edu.br,778154204,included,-1
+2026-11-21T17:36:54.921Z,1720060,valterjunior@alunos.utfpr.edu.br,778154523,"""__EXR__E6 earlier version of same study""",1
+2026-11-21T17:36:54.932Z,1720060,valterjunior@alunos.utfpr.edu.br,778154523,included,-1
+2026-11-21T17:37:06.023Z,1720060,valterjunior@alunos.utfpr.edu.br,778154290,"""__EXR__E7 retracted""",1
+2026-11-21T17:37:06.033Z,1720060,valterjunior@alunos.utfpr.edu.br,778154290,included,-1
+2026-11-21T17:39:40.063Z,1720060,valterjunior@alunos.utfpr.edu.br,778154208,"""__EXR__E3 no model or metric""",deleted
+2026-11-21T17:39:57.635Z,1720060,valterjunior@alunos.utfpr.edu.br,778154185,included,1
+2026-11-21T17:40:08.032Z,1720060,valterjunior@alunos.utfpr.edu.br,778154208,included,1
+2026-11-21T17:42:32.717Z,1720060,valterjunior@alunos.utfpr.edu.br,778154185,"""__EXR__E4 full text unavailable""",deleted
+2026-11-21T17:44:47.540Z,1720060,valterjunior@alunos.utfpr.edu.br,778154204,"""__EXR__E5 duplicate""",deleted
+2026-11-21T17:44:57.301Z,1720060,valterjunior@alunos.utfpr.edu.br,778154204,included,1
+2026-11-21T18:19:03.713Z,1720060,valterjunior@alunos.utfpr.edu.br,778154523,"""__EXR__E6 earlier version of same study""",deleted
+2026-11-21T18:19:51.008Z,1720060,valterjunior@alunos.utfpr.edu.br,778154523,included,1
+2026-11-21T18:21:00.773Z,1720060,valterjunior@alunos.utfpr.edu.br,778154523,note-30040372,1
+2026-11-21T18:22:00.471Z,1720060,valterjunior@alunos.utfpr.edu.br,778154290,"""__EXR__E7 retracted""",deleted
+2026-11-21T18:22:05.849Z,1720060,valterjunior@alunos.utfpr.edu.br,778154290,included,1
+2026-11-21T18:28:45.728Z,1720060,valterjunior@alunos.utfpr.edu.br,778154266,included,1
+2026-11-21T18:51:50.786Z,1720060,valterjunior@alunos.utfpr.edu.br,778154192,included,1
+2026-11-22T19:33:14.285Z,1720060,valterjunior@alunos.utfpr.edu.br,778154574,included,1
+2026-11-22T19:36:06.819Z,1720060,valterjunior@alunos.utfpr.edu.br,778154263,included,1
+2026-11-22T19:37:17.591Z,1720060,valterjunior@alunos.utfpr.edu.br,778154337,included,1
+2026-11-22T19:39:14.019Z,1720060,valterjunior@alunos.utfpr.edu.br,778154358,included,-1
+2026-11-22T19:39:22.870Z,1720060,valterjunior@alunos.utfpr.edu.br,778154358,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-22T19:39:22.880Z,1720060,valterjunior@alunos.utfpr.edu.br,778154358,included,-1
+2026-11-22T19:42:08.705Z,1720060,valterjunior@alunos.utfpr.edu.br,778154381,included,1
+2026-11-22T19:43:56.039Z,1720060,valterjunior@alunos.utfpr.edu.br,778154471,included,1
+2026-11-22T19:47:37.587Z,1720060,valterjunior@alunos.utfpr.edu.br,778154313,included,1
+2026-11-22T19:48:43.627Z,1720060,valterjunior@alunos.utfpr.edu.br,778154188,included,1
+2026-11-22T19:49:16.593Z,1720060,valterjunior@alunos.utfpr.edu.br,778154325,included,1
+2026-11-22T19:49:38.639Z,1720060,valterjunior@alunos.utfpr.edu.br,778154339,included,1
+2026-11-22T19:50:43.013Z,1720060,valterjunior@alunos.utfpr.edu.br,778154389,included,1
+2026-11-22T19:51:16.248Z,1720060,valterjunior@alunos.utfpr.edu.br,778154248,included,1
+2026-11-23T02:13:14.188Z,1720081,lucasrennanh@gmail.com,778154355,included,-1
+2026-11-23T02:14:26.384Z,1720081,lucasrennanh@gmail.com,778154208,included,0
+2026-11-23T02:14:31.243Z,1720081,lucasrennanh@gmail.com,778154208,included,deleted
+2026-11-23T02:16:54.077Z,1720081,lucasrennanh@gmail.com,778154208,included,deleted
+2026-11-23T02:25:25.662Z,1720081,lucasrennanh@gmail.com,778154355,"""__EXR__E1""",1
+2026-11-23T02:25:25.674Z,1720081,lucasrennanh@gmail.com,778154355,included,-1
+2026-11-23T02:26:01.935Z,1720081,lucasrennanh@gmail.com,778154208,included,1
+2026-11-23T02:27:43.479Z,1720081,lucasrennanh@gmail.com,778154185,included,1
+2026-11-23T02:28:09.074Z,1720081,lucasrennanh@gmail.com,778154204,included,1
+2026-11-23T02:28:31.241Z,1720081,lucasrennanh@gmail.com,778154523,included,1
+2026-11-23T02:28:52.053Z,1720081,lucasrennanh@gmail.com,778154290,included,1
+2026-11-23T02:29:23.224Z,1720081,lucasrennanh@gmail.com,778154266,included,1
+2026-11-23T02:29:52.195Z,1720081,lucasrennanh@gmail.com,778154192,included,1
+2026-11-23T02:32:52.644Z,1720081,lucasrennanh@gmail.com,778154574,included,1
+2026-11-23T02:33:14.752Z,1720081,lucasrennanh@gmail.com,778154263,included,1
+2026-11-23T02:33:50.883Z,1720081,lucasrennanh@gmail.com,778154337,included,1
+2026-11-23T02:34:13.043Z,1720081,lucasrennanh@gmail.com,778154358,included,-1
+2026-11-23T02:34:21.216Z,1720081,lucasrennanh@gmail.com,778154358,"""__EXR__E1""",1
+2026-11-23T02:34:21.224Z,1720081,lucasrennanh@gmail.com,778154358,included,-1
+2026-11-23T02:34:49.259Z,1720081,lucasrennanh@gmail.com,778154381,included,1
+2026-11-23T02:35:07.691Z,1720081,lucasrennanh@gmail.com,778154471,included,1
+2026-11-23T02:35:40.667Z,1720081,lucasrennanh@gmail.com,778154313,included,1
+2026-11-23T02:35:59.130Z,1720081,lucasrennanh@gmail.com,778154188,included,1
+2026-11-23T02:36:20.703Z,1720081,lucasrennanh@gmail.com,778154325,included,1
+2026-11-23T02:36:37.820Z,1720081,lucasrennanh@gmail.com,778154339,included,1
+2026-11-23T02:37:00.316Z,1720081,lucasrennanh@gmail.com,778154389,included,1
+2026-11-23T02:39:29.525Z,1720081,lucasrennanh@gmail.com,778154248,included,1
+2026-11-23T15:50:57.438Z,1720060,valterjunior@alunos.utfpr.edu.br,778154310,included,1
+2026-11-23T15:51:19.253Z,1720060,valterjunior@alunos.utfpr.edu.br,778154310,note-30158176,1
+2026-11-23T15:55:54.304Z,1720060,valterjunior@alunos.utfpr.edu.br,778154560,included,1
+2026-11-23T15:55:59.896Z,1720060,valterjunior@alunos.utfpr.edu.br,778154560,note-30158482,1
+2026-11-23T15:59:32.107Z,1720060,valterjunior@alunos.utfpr.edu.br,778154213,included,1
+2026-11-23T15:59:41.410Z,1720060,valterjunior@alunos.utfpr.edu.br,778154213,note-30158712,1
+2026-11-23T16:44:26.464Z,1720060,valterjunior@alunos.utfpr.edu.br,778154251,note-30163354,1
+2026-11-23T16:44:29.751Z,1720060,valterjunior@alunos.utfpr.edu.br,778154251,included,1
+2026-11-23T16:47:21.186Z,1720060,valterjunior@alunos.utfpr.edu.br,778154254,note-30163501,1
+2026-11-23T16:47:21.470Z,1720060,valterjunior@alunos.utfpr.edu.br,778154254,included,1
+2026-11-23T16:52:26.544Z,1720060,valterjunior@alunos.utfpr.edu.br,778154512,note-30163713,1
+2026-11-23T16:52:27.071Z,1720060,valterjunior@alunos.utfpr.edu.br,778154512,included,1
+2026-11-23T16:54:55.877Z,1720060,valterjunior@alunos.utfpr.edu.br,778154267,note-30165223,1
+2026-11-23T16:55:01.635Z,1720060,valterjunior@alunos.utfpr.edu.br,778154267,included,1
+2026-11-23T16:57:20.913Z,1720060,valterjunior@alunos.utfpr.edu.br,778154514,included,-1
+2026-11-23T16:57:31.793Z,1720060,valterjunior@alunos.utfpr.edu.br,778154514,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-23T16:57:31.803Z,1720060,valterjunior@alunos.utfpr.edu.br,778154514,included,-1
+2026-11-23T17:02:52.253Z,1720060,valterjunior@alunos.utfpr.edu.br,778154512,note-30163713,edited
+2026-11-23T17:06:46.707Z,1720060,valterjunior@alunos.utfpr.edu.br,778154514,included,1
+2026-11-23T17:07:35.461Z,1720060,valterjunior@alunos.utfpr.edu.br,778154514,"""__EXR__E1 other mode or infrastructure""",deleted
+2026-11-23T17:08:11.704Z,1720060,valterjunior@alunos.utfpr.edu.br,778154514,note-30165730,1
+2026-11-23T17:09:03.699Z,1720060,valterjunior@alunos.utfpr.edu.br,778154636,note-30165757,1
+2026-11-23T17:09:06.448Z,1720060,valterjunior@alunos.utfpr.edu.br,778154636,included,1
+2026-11-23T17:14:44.309Z,1720060,valterjunior@alunos.utfpr.edu.br,778154558,note-30166025,1
+2026-11-23T17:14:46.021Z,1720060,valterjunior@alunos.utfpr.edu.br,778154558,included,1
+2026-11-23T17:15:35.169Z,1720060,valterjunior@alunos.utfpr.edu.br,778154410,note-30166057,1
+2026-11-23T17:15:36.393Z,1720060,valterjunior@alunos.utfpr.edu.br,778154410,included,1
+2026-11-23T17:16:32.477Z,1720060,valterjunior@alunos.utfpr.edu.br,778154312,note-30166114,1
+2026-11-23T17:16:34.329Z,1720060,valterjunior@alunos.utfpr.edu.br,778154312,included,1
+2026-11-23T17:17:50.377Z,1720060,valterjunior@alunos.utfpr.edu.br,778154428,note-30166178,1
+2026-11-23T17:17:50.889Z,1720060,valterjunior@alunos.utfpr.edu.br,778154428,included,1
+2026-11-23T17:18:26.675Z,1720060,valterjunior@alunos.utfpr.edu.br,778154397,note-30166204,1
+2026-11-23T17:18:27.894Z,1720060,valterjunior@alunos.utfpr.edu.br,778154397,included,1
+2026-11-23T17:19:33.849Z,1720060,valterjunior@alunos.utfpr.edu.br,778154200,note-30166260,1
+2026-11-23T17:19:35.303Z,1720060,valterjunior@alunos.utfpr.edu.br,778154200,included,1
+2026-11-23T17:20:03.748Z,1720060,valterjunior@alunos.utfpr.edu.br,778154583,note-30166281,1
+2026-11-23T17:20:04.583Z,1720060,valterjunior@alunos.utfpr.edu.br,778154583,included,1
+2026-11-23T17:20:53.978Z,1720060,valterjunior@alunos.utfpr.edu.br,778154391,note-30166317,1
+2026-11-23T17:20:54.908Z,1720060,valterjunior@alunos.utfpr.edu.br,778154391,included,1
+2026-11-23T17:21:39.179Z,1720060,valterjunior@alunos.utfpr.edu.br,778154600,note-30166345,1
+2026-11-23T17:21:39.973Z,1720060,valterjunior@alunos.utfpr.edu.br,778154600,included,1
+2026-11-23T17:22:34.774Z,1720060,valterjunior@alunos.utfpr.edu.br,778154422,note-30166374,1
+2026-11-23T17:23:58.990Z,1720060,valterjunior@alunos.utfpr.edu.br,778154422,"""__EXR__E3 no model or metric (opinion or policy only)""",1
+2026-11-23T17:23:59.000Z,1720060,valterjunior@alunos.utfpr.edu.br,778154422,included,-1
+2026-11-23T17:27:15.390Z,1720060,valterjunior@alunos.utfpr.edu.br,778154504,note-30166577,1
+2026-11-23T17:27:15.582Z,1720060,valterjunior@alunos.utfpr.edu.br,778154504,included,1
+2026-11-23T17:27:58.331Z,1720060,valterjunior@alunos.utfpr.edu.br,778154511,note-30166614,1
+2026-11-23T17:27:59.494Z,1720060,valterjunior@alunos.utfpr.edu.br,778154511,included,1
+2026-11-23T17:28:36.084Z,1720060,valterjunior@alunos.utfpr.edu.br,778154499,note-30166643,1
+2026-11-23T17:29:07.534Z,1720060,valterjunior@alunos.utfpr.edu.br,778154499,"""__EXR__E4 full text not available""",1
+2026-11-23T17:29:07.543Z,1720060,valterjunior@alunos.utfpr.edu.br,778154499,included,-1
+2026-11-23T17:29:17.456Z,1720060,valterjunior@alunos.utfpr.edu.br,778154499,"""__EXR__E3 no model or metric (opinion or policy only)""",1
+2026-11-23T17:29:17.465Z,1720060,valterjunior@alunos.utfpr.edu.br,778154499,included,-1
+2026-11-23T17:29:17.473Z,1720060,valterjunior@alunos.utfpr.edu.br,778154499,"""__EXR__E4 full text not available""",deleted
+2026-11-23T17:30:04.516Z,1720060,valterjunior@alunos.utfpr.edu.br,778154499,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-23T17:30:04.546Z,1720060,valterjunior@alunos.utfpr.edu.br,778154499,included,-1
+2026-11-23T17:30:04.558Z,1720060,valterjunior@alunos.utfpr.edu.br,778154499,"""__EXR__E3 no model or metric (opinion or policy only)""",deleted
+2026-11-23T17:31:44.094Z,1720060,valterjunior@alunos.utfpr.edu.br,778154466,note-30166949,1
+2026-11-23T17:31:44.456Z,1720060,valterjunior@alunos.utfpr.edu.br,778154466,included,1
+2026-11-23T17:32:27.220Z,1720060,valterjunior@alunos.utfpr.edu.br,778154490,note-30166991,1
+2026-11-23T17:32:29.417Z,1720060,valterjunior@alunos.utfpr.edu.br,778154490,included,1
+2026-11-23T17:33:00.468Z,1720060,valterjunior@alunos.utfpr.edu.br,778154237,note-30167519,1
+2026-11-23T17:33:01.527Z,1720060,valterjunior@alunos.utfpr.edu.br,778154237,included,1
+2026-11-23T17:33:38.248Z,1720060,valterjunior@alunos.utfpr.edu.br,778154495,note-30168047,1
+2026-11-23T17:33:39.008Z,1720060,valterjunior@alunos.utfpr.edu.br,778154495,included,1
+2026-11-23T17:34:09.708Z,1720060,valterjunior@alunos.utfpr.edu.br,778154482,note-30168571,1
+2026-11-23T17:34:14.394Z,1720060,valterjunior@alunos.utfpr.edu.br,778154482,included,1
+2026-11-23T17:34:37.503Z,1720060,valterjunior@alunos.utfpr.edu.br,778154392,note-30169093,1
+2026-11-23T17:34:39.425Z,1720060,valterjunior@alunos.utfpr.edu.br,778154392,included,1
+2026-11-23T17:35:26.061Z,1720060,valterjunior@alunos.utfpr.edu.br,778154456,note-30169632,1
+2026-11-23T17:35:32.024Z,1720060,valterjunior@alunos.utfpr.edu.br,778154456,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-23T17:35:32.032Z,1720060,valterjunior@alunos.utfpr.edu.br,778154456,included,-1
+2026-11-23T17:35:35.903Z,1720060,valterjunior@alunos.utfpr.edu.br,778154492,included,-1
+2026-11-23T17:37:09.748Z,1720060,valterjunior@alunos.utfpr.edu.br,778154492,note-30171192,1
+2026-11-23T17:37:10.263Z,1720060,valterjunior@alunos.utfpr.edu.br,778154492,included,1
+2026-11-23T22:25:38.164Z,1720060,valterjunior@alunos.utfpr.edu.br,778154571,note-30185817,1
+2026-11-23T22:25:39.341Z,1720060,valterjunior@alunos.utfpr.edu.br,778154571,included,1
+2026-11-23T22:29:48.663Z,1720060,valterjunior@alunos.utfpr.edu.br,778154327,note-30185935,1
+2026-11-23T22:29:49.433Z,1720060,valterjunior@alunos.utfpr.edu.br,778154327,included,1
+2026-11-23T22:33:03.425Z,1720060,valterjunior@alunos.utfpr.edu.br,778154235,note-30186018,1
+2026-11-23T22:33:03.603Z,1720060,valterjunior@alunos.utfpr.edu.br,778154235,included,1
+2026-11-23T22:40:45.752Z,1720060,valterjunior@alunos.utfpr.edu.br,778154300,note-30186234,1
+2026-11-23T22:40:46.641Z,1720060,valterjunior@alunos.utfpr.edu.br,778154300,included,-1
+2026-11-23T22:45:26.565Z,1720060,valterjunior@alunos.utfpr.edu.br,778154501,note-30186400,1
+2026-11-23T22:45:26.985Z,1720060,valterjunior@alunos.utfpr.edu.br,778154501,included,1
+2026-11-23T22:47:45.633Z,1720060,valterjunior@alunos.utfpr.edu.br,778154207,note-30186477,1
+2026-11-23T22:47:46.466Z,1720060,valterjunior@alunos.utfpr.edu.br,778154207,included,1
+2026-11-23T22:51:30.229Z,1720060,valterjunior@alunos.utfpr.edu.br,778154335,note-30186601,1
+2026-11-23T22:51:30.783Z,1720060,valterjunior@alunos.utfpr.edu.br,778154335,included,1
+2026-11-23T22:55:48.839Z,1720060,valterjunior@alunos.utfpr.edu.br,778154626,note-30186747,1
+2026-11-23T22:55:49.069Z,1720060,valterjunior@alunos.utfpr.edu.br,778154626,included,1
+2026-11-23T22:57:49.476Z,1720060,valterjunior@alunos.utfpr.edu.br,778154394,note-30186828,1
+2026-11-23T22:57:50.117Z,1720060,valterjunior@alunos.utfpr.edu.br,778154394,included,1
+2026-11-23T22:59:50.748Z,1720060,valterjunior@alunos.utfpr.edu.br,778154615,note-30186903,1
+2026-11-23T22:59:50.988Z,1720060,valterjunior@alunos.utfpr.edu.br,778154615,included,1
+2026-11-24T00:14:25.322Z,1720060,valterjunior@alunos.utfpr.edu.br,778154632,note-30189781,1
+2026-11-24T00:14:25.615Z,1720060,valterjunior@alunos.utfpr.edu.br,778154632,included,1
+2026-11-24T00:17:27.156Z,1720060,valterjunior@alunos.utfpr.edu.br,778154577,note-30189851,1
+2026-11-24T00:17:27.479Z,1720060,valterjunior@alunos.utfpr.edu.br,778154577,included,1
+2026-11-24T00:19:53.242Z,1720060,valterjunior@alunos.utfpr.edu.br,778154224,note-30189915,1
+2026-11-24T00:19:53.521Z,1720060,valterjunior@alunos.utfpr.edu.br,778154224,included,1
+2026-11-24T00:21:56.116Z,1720060,valterjunior@alunos.utfpr.edu.br,778154303,note-30189966,1
+2026-11-24T00:21:56.349Z,1720060,valterjunior@alunos.utfpr.edu.br,778154303,included,1
+2026-11-24T00:24:40.006Z,1720060,valterjunior@alunos.utfpr.edu.br,778154262,note-30190062,1
+2026-11-24T00:24:41.270Z,1720060,valterjunior@alunos.utfpr.edu.br,778154262,included,1
+2026-11-24T00:26:34.869Z,1720060,valterjunior@alunos.utfpr.edu.br,778154425,note-30190125,1
+2026-11-24T00:26:35.167Z,1720060,valterjunior@alunos.utfpr.edu.br,778154425,included,1
+2026-11-24T00:29:15.366Z,1720060,valterjunior@alunos.utfpr.edu.br,778154340,note-30190170,1
+2026-11-24T00:29:15.703Z,1720060,valterjunior@alunos.utfpr.edu.br,778154340,included,1
+2026-11-24T00:30:26.416Z,1720060,valterjunior@alunos.utfpr.edu.br,778154441,note-30190201,1
+2026-11-24T00:30:27.569Z,1720060,valterjunior@alunos.utfpr.edu.br,778154441,included,1
+2026-11-24T00:37:44.974Z,1720060,valterjunior@alunos.utfpr.edu.br,778154226,note-30190375,1
+2026-11-24T00:37:45.597Z,1720060,valterjunior@alunos.utfpr.edu.br,778154226,included,1
+2026-11-24T00:44:18.984Z,1720060,valterjunior@alunos.utfpr.edu.br,778154551,note-30190520,1
+2026-11-24T00:44:19.183Z,1720060,valterjunior@alunos.utfpr.edu.br,778154551,included,1
+2026-11-24T01:00:45.302Z,1720081,lucasrennanh@gmail.com,778154310,included,1
+2026-11-24T01:01:03.421Z,1720081,lucasrennanh@gmail.com,778154560,included,1
+2026-11-24T01:01:24.207Z,1720081,lucasrennanh@gmail.com,778154213,included,1
+2026-11-24T01:01:49.337Z,1720081,lucasrennanh@gmail.com,778154251,included,1
+2026-11-24T01:02:06.207Z,1720081,lucasrennanh@gmail.com,778154254,included,1
+2026-11-24T01:02:23.096Z,1720081,lucasrennanh@gmail.com,778154512,included,1
+2026-11-24T01:03:31.909Z,1720081,lucasrennanh@gmail.com,778154267,included,-1
+2026-11-24T01:03:36.728Z,1720081,lucasrennanh@gmail.com,778154267,"""__EXR__E1""",1
+2026-11-24T01:03:36.736Z,1720081,lucasrennanh@gmail.com,778154267,included,-1
+2026-11-24T01:03:56.174Z,1720081,lucasrennanh@gmail.com,778154514,included,1
+2026-11-24T01:04:13.383Z,1720081,lucasrennanh@gmail.com,778154636,included,1
+2026-11-24T01:04:32.118Z,1720081,lucasrennanh@gmail.com,778154558,included,1
+2026-11-24T01:05:03.868Z,1720081,lucasrennanh@gmail.com,778154410,included,1
+2026-11-24T01:05:18.874Z,1720081,lucasrennanh@gmail.com,778154312,included,1
+2026-11-24T01:05:41.139Z,1720081,lucasrennanh@gmail.com,778154428,included,1
+2026-11-24T01:06:19.651Z,1720081,lucasrennanh@gmail.com,778154397,included,1
+2026-11-24T01:06:45.034Z,1720081,lucasrennanh@gmail.com,778154200,included,1
+2026-11-24T01:07:01.820Z,1720081,lucasrennanh@gmail.com,778154583,included,1
+2026-11-24T01:07:20.263Z,1720081,lucasrennanh@gmail.com,778154391,included,1
+2026-11-24T01:07:42.582Z,1720081,lucasrennanh@gmail.com,778154600,included,1
+2026-11-24T01:08:04.198Z,1720081,lucasrennanh@gmail.com,778154422,included,-1
+2026-11-24T01:08:08.688Z,1720081,lucasrennanh@gmail.com,778154422,"""__EXR__E1""",1
+2026-11-24T01:08:08.695Z,1720081,lucasrennanh@gmail.com,778154422,included,-1
+2026-11-24T01:08:51.918Z,1720081,lucasrennanh@gmail.com,778154504,included,-1
+2026-11-24T01:09:08.537Z,1720081,lucasrennanh@gmail.com,778154504,"""__EXR__E1""",1
+2026-11-24T01:09:08.545Z,1720081,lucasrennanh@gmail.com,778154504,included,-1
+2026-11-24T01:09:31.142Z,1720081,lucasrennanh@gmail.com,778154511,included,1
+2026-11-24T01:09:52.727Z,1720081,lucasrennanh@gmail.com,778154499,included,-1
+2026-11-24T01:09:57.453Z,1720081,lucasrennanh@gmail.com,778154499,"""__EXR__E1""",1
+2026-11-24T01:09:57.464Z,1720081,lucasrennanh@gmail.com,778154499,included,-1
+2026-11-24T01:10:16.398Z,1720081,lucasrennanh@gmail.com,778154466,included,1
+2026-11-24T01:10:41.481Z,1720081,lucasrennanh@gmail.com,778154490,included,1
+2026-11-24T01:11:00.824Z,1720081,lucasrennanh@gmail.com,778154237,included,1
+2026-11-24T01:11:17.414Z,1720081,lucasrennanh@gmail.com,778154495,included,1
+2026-11-24T01:11:38.112Z,1720081,lucasrennanh@gmail.com,778154482,included,-1
+2026-11-24T01:11:42.223Z,1720081,lucasrennanh@gmail.com,778154482,"""__EXR__E1""",1
+2026-11-24T01:11:42.230Z,1720081,lucasrennanh@gmail.com,778154482,included,-1
+2026-11-24T01:12:07.821Z,1720081,lucasrennanh@gmail.com,778154392,"""__EXR__E1""",1
+2026-11-24T01:12:07.829Z,1720081,lucasrennanh@gmail.com,778154392,included,-1
+2026-11-24T01:12:44.253Z,1720081,lucasrennanh@gmail.com,778154456,"""__EXR__E1""",1
+2026-11-24T01:12:44.262Z,1720081,lucasrennanh@gmail.com,778154456,included,-1
+2026-11-24T01:13:09.958Z,1720081,lucasrennanh@gmail.com,778154492,included,1
+2026-11-26T01:25:41.319Z,1720060,valterjunior@alunos.utfpr.edu.br,778154300,included,1
+2026-11-26T01:26:05.975Z,1720060,valterjunior@alunos.utfpr.edu.br,778154300,note-30322360,1
+2026-11-26T01:26:48.035Z,1720081,lucasrennanh@gmail.com,778154480,included,-1
+2026-11-26T01:26:56.262Z,1720060,valterjunior@alunos.utfpr.edu.br,778154300,included,-1
+2026-11-26T01:26:59.360Z,1720060,valterjunior@alunos.utfpr.edu.br,778154300,note-30322378,1
+2026-11-26T01:27:00.177Z,1720081,lucasrennanh@gmail.com,778154480,"""__EXR__E8""",1
+2026-11-26T01:27:00.186Z,1720081,lucasrennanh@gmail.com,778154480,included,-1
+2026-11-26T01:27:26.303Z,1720081,lucasrennanh@gmail.com,778154194,included,1
+2026-11-26T01:27:49.469Z,1720081,lucasrennanh@gmail.com,778154553,"""__EXR__E1""",1
+2026-11-26T01:27:49.480Z,1720081,lucasrennanh@gmail.com,778154553,included,-1
+2026-11-26T01:28:21.192Z,1720081,lucasrennanh@gmail.com,778154211,"""__EXR__E1""",1
+2026-11-26T01:28:21.203Z,1720081,lucasrennanh@gmail.com,778154211,included,-1
+2026-11-26T01:28:43.922Z,1720081,lucasrennanh@gmail.com,778154429,included,1
+2026-11-26T01:29:19.487Z,1720081,lucasrennanh@gmail.com,778154332,included,1
+2026-11-27T02:25:38.953Z,1720081,lucasrennanh@gmail.com,778154203,included,1
+2026-11-27T02:26:08.147Z,1720081,lucasrennanh@gmail.com,778154187,included,1
+2026-11-27T02:27:05.918Z,1720081,lucasrennanh@gmail.com,778154447,included,1
+2026-11-27T02:27:30.554Z,1720081,lucasrennanh@gmail.com,778154621,"""__EXR__E1""",1
+2026-11-27T02:27:30.566Z,1720081,lucasrennanh@gmail.com,778154621,included,-1
+2026-11-27T02:27:59.100Z,1720081,lucasrennanh@gmail.com,778154274,included,1
+2026-11-27T02:28:18.672Z,1720081,lucasrennanh@gmail.com,778154522,included,1
+2026-11-27T02:28:41.742Z,1720081,lucasrennanh@gmail.com,778154217,included,1
+2026-11-27T02:29:22.253Z,1720081,lucasrennanh@gmail.com,778154502,included,1
+2026-11-27T02:29:48.994Z,1720081,lucasrennanh@gmail.com,778154516,included,1
+2026-11-27T02:30:21.860Z,1720081,lucasrennanh@gmail.com,778154570,"""__EXR__E1""",1
+2026-11-27T02:30:21.869Z,1720081,lucasrennanh@gmail.com,778154570,included,-1
+2026-11-27T02:30:51.522Z,1720081,lucasrennanh@gmail.com,778154430,"""__EXR__E1""",1
+2026-11-27T02:30:51.532Z,1720081,lucasrennanh@gmail.com,778154430,included,-1
+2026-11-27T02:31:36.109Z,1720081,lucasrennanh@gmail.com,778154329,"""__EXR__E1""",1
+2026-11-27T02:31:36.117Z,1720081,lucasrennanh@gmail.com,778154329,included,-1
+2026-11-27T02:32:22.524Z,1720081,lucasrennanh@gmail.com,778154209,included,1
+2026-11-27T02:32:55.690Z,1720081,lucasrennanh@gmail.com,778154404,included,1
+2026-11-27T02:33:21.484Z,1720081,lucasrennanh@gmail.com,778154399,"""__EXR__E1""",1
+2026-11-27T02:33:21.492Z,1720081,lucasrennanh@gmail.com,778154399,included,-1
+2026-11-27T02:33:41.536Z,1720081,lucasrennanh@gmail.com,778154610,included,1
+2026-11-27T02:34:02.433Z,1720081,lucasrennanh@gmail.com,778154537,included,1
+2026-11-27T02:34:31.422Z,1720081,lucasrennanh@gmail.com,778154559,included,1
+2026-11-27T02:34:59.355Z,1720081,lucasrennanh@gmail.com,778154387,included,1
+2026-11-27T02:35:20.472Z,1720081,lucasrennanh@gmail.com,778154601,included,1
+2026-11-27T02:35:51.098Z,1720081,lucasrennanh@gmail.com,778154550,included,1
+2026-11-27T02:36:10.425Z,1720081,lucasrennanh@gmail.com,778154586,included,1
+2026-11-27T02:36:35.106Z,1720081,lucasrennanh@gmail.com,778154440,"""__EXR__E8""",1
+2026-11-27T02:36:35.116Z,1720081,lucasrennanh@gmail.com,778154440,included,-1
+2026-11-27T02:37:04.597Z,1720081,lucasrennanh@gmail.com,778154454,"""__EXR__E1""",1
+2026-11-27T02:37:04.629Z,1720081,lucasrennanh@gmail.com,778154454,included,-1
+2026-11-27T02:39:36.986Z,1720081,lucasrennanh@gmail.com,778154378,"""__EXR__E1""",1
+2026-11-27T02:39:36.994Z,1720081,lucasrennanh@gmail.com,778154378,included,-1
+2026-11-27T02:40:32.363Z,1720081,lucasrennanh@gmail.com,778154578,"""__EXR__E8""",1
+2026-11-27T02:40:32.370Z,1720081,lucasrennanh@gmail.com,778154578,included,-1
+2026-11-27T02:41:43.523Z,1720081,lucasrennanh@gmail.com,778154307,included,1
+2026-11-27T02:42:02.891Z,1720081,lucasrennanh@gmail.com,778154409,"""__EXR__E8""",1
+2026-11-27T02:42:02.901Z,1720081,lucasrennanh@gmail.com,778154409,included,-1
+2026-11-27T02:42:21.317Z,1720081,lucasrennanh@gmail.com,778154316,included,1
+2026-11-27T02:42:45.892Z,1720081,lucasrennanh@gmail.com,778154330,included,1
+2026-11-27T02:43:29.532Z,1720081,lucasrennanh@gmail.com,778154349,included,1
+2026-11-27T02:44:06.390Z,1720081,lucasrennanh@gmail.com,778154473,"""__EXR__E8""",1
+2026-11-27T02:44:06.398Z,1720081,lucasrennanh@gmail.com,778154473,included,-1
+2026-11-27T02:44:45.742Z,1720081,lucasrennanh@gmail.com,778154225,included,1
+2026-11-27T02:45:11.295Z,1720081,lucasrennanh@gmail.com,778154206,included,1
+2026-11-27T02:45:27.991Z,1720081,lucasrennanh@gmail.com,778154202,included,1
+2026-11-27T02:45:52.172Z,1720081,lucasrennanh@gmail.com,778154510,included,1
+2026-11-27T02:46:11.418Z,1720081,lucasrennanh@gmail.com,778154631,included,1
+2026-11-27T02:46:32.106Z,1720081,lucasrennanh@gmail.com,778154393,included,1
+2026-11-27T02:47:01.087Z,1720081,lucasrennanh@gmail.com,778154486,"""__EXR__E8""",1
+2026-11-27T02:47:01.095Z,1720081,lucasrennanh@gmail.com,778154486,included,-1
+2026-11-27T02:47:21.954Z,1720081,lucasrennanh@gmail.com,778154451,included,1
+2026-11-27T02:47:44.817Z,1720081,lucasrennanh@gmail.com,778154598,included,1
+2026-11-27T02:48:05.695Z,1720081,lucasrennanh@gmail.com,778154491,included,1
+2026-11-27T02:48:33.348Z,1720081,lucasrennanh@gmail.com,778154494,included,1
+2026-11-27T02:49:19.324Z,1720081,lucasrennanh@gmail.com,778154541,included,1
+2026-11-27T02:49:37.878Z,1720081,lucasrennanh@gmail.com,778154587,included,1
+2026-11-27T02:49:56.510Z,1720081,lucasrennanh@gmail.com,778154564,included,1
+2026-11-27T02:50:17.614Z,1720081,lucasrennanh@gmail.com,778154435,"""__EXR__E8""",1
+2026-11-27T02:50:17.625Z,1720081,lucasrennanh@gmail.com,778154435,included,-1
+2026-11-27T02:50:37.870Z,1720081,lucasrennanh@gmail.com,778154453,"""__EXR__E8""",1
+2026-11-27T02:50:37.916Z,1720081,lucasrennanh@gmail.com,778154453,included,-1
+2026-11-27T02:50:59.119Z,1720081,lucasrennanh@gmail.com,778154437,"""__EXR__E8""",1
+2026-11-27T02:50:59.127Z,1720081,lucasrennanh@gmail.com,778154437,included,-1
+2026-11-27T02:51:29.072Z,1720081,lucasrennanh@gmail.com,778154437,included,1
+2026-11-27T02:51:33.993Z,1720081,lucasrennanh@gmail.com,778154437,"""__EXR__E8""",deleted
+2026-11-27T02:51:58.249Z,1720081,lucasrennanh@gmail.com,778154390,included,1
+2026-11-27T02:52:36.179Z,1720081,lucasrennanh@gmail.com,778154633,included,-1
+2026-11-27T02:52:42.086Z,1720081,lucasrennanh@gmail.com,778154633,"""__EXR__E8""",1
+2026-11-27T02:52:42.095Z,1720081,lucasrennanh@gmail.com,778154633,included,-1
+2026-11-27T03:02:09.069Z,1720081,lucasrennanh@gmail.com,778154379,included,1
+2026-11-27T03:02:43.705Z,1720081,lucasrennanh@gmail.com,778154616,included,1
+2026-11-27T03:03:05.703Z,1720081,lucasrennanh@gmail.com,778154536,included,1
+2026-11-27T03:03:26.522Z,1720081,lucasrennanh@gmail.com,778154581,included,1
+2026-11-27T03:05:28.613Z,1720081,lucasrennanh@gmail.com,778154191,included,1
+2026-11-27T03:05:59.062Z,1720081,lucasrennanh@gmail.com,778154219,"""__EXR__E8""",1
+2026-11-27T03:05:59.070Z,1720081,lucasrennanh@gmail.com,778154219,included,-1
+2026-11-27T03:06:21.293Z,1720081,lucasrennanh@gmail.com,778154368,"""__EXR__E8""",1
+2026-11-27T03:06:21.302Z,1720081,lucasrennanh@gmail.com,778154368,included,-1
+2026-11-27T03:06:40.336Z,1720081,lucasrennanh@gmail.com,778154205,included,1
+2026-11-27T03:07:00.408Z,1720081,lucasrennanh@gmail.com,778154311,included,1
+2026-11-27T11:40:26.718Z,1720060,valterjunior@alunos.utfpr.edu.br,778154267,note-30449094,1
+2026-11-27T11:41:15.163Z,1720060,valterjunior@alunos.utfpr.edu.br,778154504,note-30449123,1
+2026-11-27T11:42:05.934Z,1720060,valterjunior@alunos.utfpr.edu.br,778154482,included,-1
+2026-11-27T11:43:26.228Z,1720060,valterjunior@alunos.utfpr.edu.br,778154482,"""__EXR__E8""",1
+2026-11-27T11:43:26.237Z,1720060,valterjunior@alunos.utfpr.edu.br,778154482,included,-1
+2026-11-27T11:43:31.375Z,1720060,valterjunior@alunos.utfpr.edu.br,778154482,note-30449199,1
+2026-11-27T11:45:03.096Z,1720060,valterjunior@alunos.utfpr.edu.br,778154392,"""hazmat""",1
+2026-11-27T11:45:26.410Z,1720060,valterjunior@alunos.utfpr.edu.br,778154392,note-30449269,1
+2026-11-27T11:53:45.890Z,1720060,valterjunior@alunos.utfpr.edu.br,778154512,included,-1
+2026-11-27T11:53:58.903Z,1720060,valterjunior@alunos.utfpr.edu.br,778154512,note-30449587,1
+2026-11-27T11:54:04.902Z,1720060,valterjunior@alunos.utfpr.edu.br,778154512,"""__EXR__E8""",1
+2026-11-27T11:54:04.914Z,1720060,valterjunior@alunos.utfpr.edu.br,778154512,included,-1
+2026-11-27T11:56:17.317Z,1720060,valterjunior@alunos.utfpr.edu.br,778154512,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T11:56:17.326Z,1720060,valterjunior@alunos.utfpr.edu.br,778154512,included,-1
+2026-11-27T11:56:19.695Z,1720060,valterjunior@alunos.utfpr.edu.br,778154512,"""__EXR__E8""",deleted
+2026-11-27T11:58:35.570Z,1720060,valterjunior@alunos.utfpr.edu.br,778154482,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T11:58:35.642Z,1720060,valterjunior@alunos.utfpr.edu.br,778154482,included,-1
+2026-11-27T11:58:35.654Z,1720060,valterjunior@alunos.utfpr.edu.br,778154482,"""__EXR__E8""",deleted
+2026-11-27T12:00:26.275Z,1720060,valterjunior@alunos.utfpr.edu.br,778154514,included,-1
+2026-11-27T12:00:35.679Z,1720060,valterjunior@alunos.utfpr.edu.br,778154514,note-30449835,1
+2026-11-27T12:00:40.187Z,1720060,valterjunior@alunos.utfpr.edu.br,778154514,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T12:00:40.211Z,1720060,valterjunior@alunos.utfpr.edu.br,778154514,included,-1
+2026-11-27T12:02:23.255Z,1720060,valterjunior@alunos.utfpr.edu.br,778154492,included,-1
+2026-11-27T12:02:30.710Z,1720060,valterjunior@alunos.utfpr.edu.br,778154492,note-30449899,1
+2026-11-27T12:02:34.658Z,1720060,valterjunior@alunos.utfpr.edu.br,778154492,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T12:02:34.674Z,1720060,valterjunior@alunos.utfpr.edu.br,778154492,included,-1
+2026-11-27T12:06:57.792Z,1720060,valterjunior@alunos.utfpr.edu.br,778154248,note-30450111,1
+2026-11-27T12:07:02.677Z,1720060,valterjunior@alunos.utfpr.edu.br,778154248,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T12:07:02.762Z,1720060,valterjunior@alunos.utfpr.edu.br,778154248,included,-1
+2026-11-27T12:07:08.240Z,1720060,valterjunior@alunos.utfpr.edu.br,778154248,included,deleted
+2026-11-27T12:08:41.311Z,1720060,valterjunior@alunos.utfpr.edu.br,778154185,note-30450172,1
+2026-11-27T12:08:46.146Z,1720060,valterjunior@alunos.utfpr.edu.br,778154185,included,-1
+2026-11-27T12:08:52.951Z,1720060,valterjunior@alunos.utfpr.edu.br,778154185,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T12:08:52.963Z,1720060,valterjunior@alunos.utfpr.edu.br,778154185,included,-1
+2026-11-27T12:09:59.137Z,1720060,valterjunior@alunos.utfpr.edu.br,778154523,note-30450211,1
+2026-11-27T12:10:04.490Z,1720060,valterjunior@alunos.utfpr.edu.br,778154523,included,-1
+2026-11-27T12:10:16.537Z,1720060,valterjunior@alunos.utfpr.edu.br,778154523,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T12:10:16.547Z,1720060,valterjunior@alunos.utfpr.edu.br,778154523,included,-1
+2026-11-27T12:11:01.807Z,1720060,valterjunior@alunos.utfpr.edu.br,778154471,note-30450250,1
+2026-11-27T12:11:06.333Z,1720060,valterjunior@alunos.utfpr.edu.br,778154471,included,-1
+2026-11-27T12:11:15.680Z,1720060,valterjunior@alunos.utfpr.edu.br,778154471,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T12:11:15.687Z,1720060,valterjunior@alunos.utfpr.edu.br,778154471,included,-1
+2026-11-27T13:47:12.672Z,1720060,valterjunior@alunos.utfpr.edu.br,778154335,note-30455508,1
+2026-11-27T13:49:15.311Z,1720060,valterjunior@alunos.utfpr.edu.br,778154327,note-30455607,1
+2026-11-27T13:50:15.515Z,1720060,valterjunior@alunos.utfpr.edu.br,778154592,note-30455674,1
+2026-11-27T13:50:20.787Z,1720060,valterjunior@alunos.utfpr.edu.br,778154592,included,1
+2026-11-27T13:50:48.636Z,1720060,valterjunior@alunos.utfpr.edu.br,778154398,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T13:50:48.649Z,1720060,valterjunior@alunos.utfpr.edu.br,778154398,included,-1
+2026-11-27T13:51:44.836Z,1720060,valterjunior@alunos.utfpr.edu.br,778154228,note-30455764,1
+2026-11-27T13:51:46.010Z,1720060,valterjunior@alunos.utfpr.edu.br,778154228,included,1
+2026-11-27T13:52:27.986Z,1720060,valterjunior@alunos.utfpr.edu.br,778154408,note-30455808,1
+2026-11-27T13:52:51.064Z,1720060,valterjunior@alunos.utfpr.edu.br,778154408,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-27T13:52:51.073Z,1720060,valterjunior@alunos.utfpr.edu.br,778154408,included,-1
+2026-11-27T13:53:25.963Z,1720060,valterjunior@alunos.utfpr.edu.br,778154622,included,1
+2026-11-27T13:54:01.766Z,1720060,valterjunior@alunos.utfpr.edu.br,778154623,included,1
+2026-11-27T13:55:27.269Z,1720060,valterjunior@alunos.utfpr.edu.br,778154623,note-30455991,1
+2026-11-27T13:55:44.721Z,1720060,valterjunior@alunos.utfpr.edu.br,778154640,included,1
+2026-11-27T13:55:49.515Z,1720060,valterjunior@alunos.utfpr.edu.br,778154640,note-30456019,1
+2026-11-27T13:56:26.275Z,1720060,valterjunior@alunos.utfpr.edu.br,778154412,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-27T13:56:26.345Z,1720060,valterjunior@alunos.utfpr.edu.br,778154412,included,-1
+2026-11-27T13:57:11.903Z,1720060,valterjunior@alunos.utfpr.edu.br,778154412,note-30456092,1
+2026-11-27T13:57:14.929Z,1720060,valterjunior@alunos.utfpr.edu.br,778154535,included,1
+2026-11-27T13:57:38.931Z,1720060,valterjunior@alunos.utfpr.edu.br,778154535,note-30456116,1
+2026-11-27T13:57:49.430Z,1720060,valterjunior@alunos.utfpr.edu.br,778154407,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-27T13:57:49.440Z,1720060,valterjunior@alunos.utfpr.edu.br,778154407,included,-1
+2026-11-27T15:26:28.006Z,1720081,lucasrennanh@gmail.com,778154185,included,deleted
+2026-11-27T15:26:32.403Z,1720081,lucasrennanh@gmail.com,778154185,included,-1
+2026-11-27T15:26:38.086Z,1720081,lucasrennanh@gmail.com,778154523,included,-1
+2026-11-27T15:26:48.920Z,1720081,lucasrennanh@gmail.com,778154471,included,-1
+2026-11-27T15:26:54.153Z,1720081,lucasrennanh@gmail.com,778154248,included,-1
+2026-11-27T15:26:59.590Z,1720081,lucasrennanh@gmail.com,778154512,included,-1
+2026-11-27T15:27:27.576Z,1720081,lucasrennanh@gmail.com,778154514,included,-1
+2026-11-27T15:27:36.286Z,1720081,lucasrennanh@gmail.com,778154492,included,-1
+2026-11-27T15:27:52.887Z,1720081,lucasrennanh@gmail.com,778154267,"""__EXR__E1""",deleted
+2026-11-27T15:27:55.441Z,1720081,lucasrennanh@gmail.com,778154267,included,1
+2026-11-27T15:28:07.378Z,1720081,lucasrennanh@gmail.com,778154504,"""__EXR__E1""",deleted
+2026-11-27T15:28:12.012Z,1720081,lucasrennanh@gmail.com,778154504,included,1
+2026-11-27T15:28:47.451Z,1720081,lucasrennanh@gmail.com,778154392,"""__EXR__E1""",deleted
+2026-11-27T15:28:57.336Z,1720081,lucasrennanh@gmail.com,778154392,included,1
+2026-11-27T15:32:39.262Z,1720081,lucasrennanh@gmail.com,778154480,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:32:39.362Z,1720081,lucasrennanh@gmail.com,778154480,included,-1
+2026-11-27T15:32:39.462Z,1720081,lucasrennanh@gmail.com,778154480,"""__EXR__E8""",deleted
+2026-11-27T15:32:42.675Z,1720081,lucasrennanh@gmail.com,778154553,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-27T15:32:42.685Z,1720081,lucasrennanh@gmail.com,778154553,included,-1
+2026-11-27T15:32:42.694Z,1720081,lucasrennanh@gmail.com,778154553,"""__EXR__E1""",deleted
+2026-11-27T15:32:50.142Z,1720081,lucasrennanh@gmail.com,778154211,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-27T15:32:50.152Z,1720081,lucasrennanh@gmail.com,778154211,included,-1
+2026-11-27T15:32:50.211Z,1720081,lucasrennanh@gmail.com,778154211,"""__EXR__E1""",deleted
+2026-11-27T15:32:54.953Z,1720081,lucasrennanh@gmail.com,778154621,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-27T15:32:54.959Z,1720081,lucasrennanh@gmail.com,778154621,included,-1
+2026-11-27T15:32:54.969Z,1720081,lucasrennanh@gmail.com,778154621,"""__EXR__E1""",deleted
+2026-11-27T15:32:59.223Z,1720081,lucasrennanh@gmail.com,778154570,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-27T15:32:59.232Z,1720081,lucasrennanh@gmail.com,778154570,included,-1
+2026-11-27T15:32:59.253Z,1720081,lucasrennanh@gmail.com,778154570,"""__EXR__E1""",deleted
+2026-11-27T15:33:03.998Z,1720081,lucasrennanh@gmail.com,778154430,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-27T15:33:04.007Z,1720081,lucasrennanh@gmail.com,778154430,included,-1
+2026-11-27T15:33:04.019Z,1720081,lucasrennanh@gmail.com,778154430,"""__EXR__E1""",deleted
+2026-11-27T15:33:11.639Z,1720081,lucasrennanh@gmail.com,778154329,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-27T15:33:11.647Z,1720081,lucasrennanh@gmail.com,778154329,included,-1
+2026-11-27T15:33:11.657Z,1720081,lucasrennanh@gmail.com,778154329,"""__EXR__E1""",deleted
+2026-11-27T15:33:15.657Z,1720081,lucasrennanh@gmail.com,778154399,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-27T15:33:15.670Z,1720081,lucasrennanh@gmail.com,778154399,included,-1
+2026-11-27T15:33:15.684Z,1720081,lucasrennanh@gmail.com,778154399,"""__EXR__E1""",deleted
+2026-11-27T15:33:24.060Z,1720081,lucasrennanh@gmail.com,778154440,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:33:24.073Z,1720081,lucasrennanh@gmail.com,778154440,included,-1
+2026-11-27T15:33:24.084Z,1720081,lucasrennanh@gmail.com,778154440,"""__EXR__E8""",deleted
+2026-11-27T15:33:27.552Z,1720081,lucasrennanh@gmail.com,778154454,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-27T15:33:27.561Z,1720081,lucasrennanh@gmail.com,778154454,included,-1
+2026-11-27T15:33:27.569Z,1720081,lucasrennanh@gmail.com,778154454,"""__EXR__E1""",deleted
+2026-11-27T15:33:33.496Z,1720081,lucasrennanh@gmail.com,778154378,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-27T15:33:33.506Z,1720081,lucasrennanh@gmail.com,778154378,included,-1
+2026-11-27T15:33:33.517Z,1720081,lucasrennanh@gmail.com,778154378,"""__EXR__E1""",deleted
+2026-11-27T15:33:37.932Z,1720081,lucasrennanh@gmail.com,778154578,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:33:37.942Z,1720081,lucasrennanh@gmail.com,778154578,included,-1
+2026-11-27T15:33:37.954Z,1720081,lucasrennanh@gmail.com,778154578,"""__EXR__E8""",deleted
+2026-11-27T15:33:43.616Z,1720081,lucasrennanh@gmail.com,778154409,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:33:43.626Z,1720081,lucasrennanh@gmail.com,778154409,included,-1
+2026-11-27T15:33:43.637Z,1720081,lucasrennanh@gmail.com,778154409,"""__EXR__E8""",deleted
+2026-11-27T15:33:49.915Z,1720081,lucasrennanh@gmail.com,778154473,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:33:49.922Z,1720081,lucasrennanh@gmail.com,778154473,included,-1
+2026-11-27T15:33:49.965Z,1720081,lucasrennanh@gmail.com,778154473,"""__EXR__E8""",deleted
+2026-11-27T15:33:56.313Z,1720081,lucasrennanh@gmail.com,778154486,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:33:56.329Z,1720081,lucasrennanh@gmail.com,778154486,included,-1
+2026-11-27T15:33:56.423Z,1720081,lucasrennanh@gmail.com,778154486,"""__EXR__E8""",deleted
+2026-11-27T15:34:02.522Z,1720081,lucasrennanh@gmail.com,778154435,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:34:02.564Z,1720081,lucasrennanh@gmail.com,778154435,included,-1
+2026-11-27T15:34:02.809Z,1720081,lucasrennanh@gmail.com,778154435,"""__EXR__E8""",deleted
+2026-11-27T15:34:06.911Z,1720081,lucasrennanh@gmail.com,778154453,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:34:06.966Z,1720081,lucasrennanh@gmail.com,778154453,included,-1
+2026-11-27T15:34:06.978Z,1720081,lucasrennanh@gmail.com,778154453,"""__EXR__E8""",deleted
+2026-11-27T15:34:11.238Z,1720081,lucasrennanh@gmail.com,778154633,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:34:11.247Z,1720081,lucasrennanh@gmail.com,778154633,included,-1
+2026-11-27T15:34:11.263Z,1720081,lucasrennanh@gmail.com,778154633,"""__EXR__E8""",deleted
+2026-11-27T15:34:16.610Z,1720081,lucasrennanh@gmail.com,778154219,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:34:16.619Z,1720081,lucasrennanh@gmail.com,778154219,included,-1
+2026-11-27T15:34:16.628Z,1720081,lucasrennanh@gmail.com,778154219,"""__EXR__E8""",deleted
+2026-11-27T15:34:21.810Z,1720081,lucasrennanh@gmail.com,778154368,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:34:21.817Z,1720081,lucasrennanh@gmail.com,778154368,included,-1
+2026-11-27T15:34:21.827Z,1720081,lucasrennanh@gmail.com,778154368,"""__EXR__E8""",deleted
+2026-11-27T15:49:08.809Z,1720081,lucasrennanh@gmail.com,778154354,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:49:08.864Z,1720081,lucasrennanh@gmail.com,778154354,included,-1
+2026-11-27T15:49:35.262Z,1720081,lucasrennanh@gmail.com,778154257,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:49:35.280Z,1720081,lucasrennanh@gmail.com,778154257,included,-1
+2026-11-27T15:50:32.160Z,1720081,lucasrennanh@gmail.com,778154214,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:50:32.173Z,1720081,lucasrennanh@gmail.com,778154214,included,-1
+2026-11-27T15:50:55.125Z,1720081,lucasrennanh@gmail.com,778154239,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:50:55.142Z,1720081,lucasrennanh@gmail.com,778154239,included,-1
+2026-11-27T15:51:17.912Z,1720081,lucasrennanh@gmail.com,778154261,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:51:17.954Z,1720081,lucasrennanh@gmail.com,778154261,included,-1
+2026-11-27T15:51:49.501Z,1720081,lucasrennanh@gmail.com,778154629,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:51:49.512Z,1720081,lucasrennanh@gmail.com,778154629,included,-1
+2026-11-27T15:52:08.099Z,1720081,lucasrennanh@gmail.com,778154298,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:52:08.108Z,1720081,lucasrennanh@gmail.com,778154298,included,-1
+2026-11-27T15:52:49.555Z,1720081,lucasrennanh@gmail.com,778154315,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:52:49.565Z,1720081,lucasrennanh@gmail.com,778154315,included,-1
+2026-11-27T15:53:18.770Z,1720081,lucasrennanh@gmail.com,778154212,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:53:18.779Z,1720081,lucasrennanh@gmail.com,778154212,included,-1
+2026-11-27T15:55:57.405Z,1720081,lucasrennanh@gmail.com,778154314,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:55:57.414Z,1720081,lucasrennanh@gmail.com,778154314,included,-1
+2026-11-27T15:56:42.263Z,1720081,lucasrennanh@gmail.com,778154280,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:56:42.276Z,1720081,lucasrennanh@gmail.com,778154280,included,-1
+2026-11-27T15:57:16.600Z,1720081,lucasrennanh@gmail.com,778154306,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:57:16.609Z,1720081,lucasrennanh@gmail.com,778154306,included,-1
+2026-11-27T15:57:38.296Z,1720081,lucasrennanh@gmail.com,778154210,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:57:38.307Z,1720081,lucasrennanh@gmail.com,778154210,included,-1
+2026-11-27T15:58:17.271Z,1720081,lucasrennanh@gmail.com,778154199,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:58:17.280Z,1720081,lucasrennanh@gmail.com,778154199,included,-1
+2026-11-27T15:58:45.762Z,1720081,lucasrennanh@gmail.com,778154319,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T15:58:45.812Z,1720081,lucasrennanh@gmail.com,778154319,included,-1
+2026-11-27T19:12:05.324Z,1720081,lucasrennanh@gmail.com,778154218,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T19:12:05.358Z,1720081,lucasrennanh@gmail.com,778154218,included,-1
+2026-11-27T19:12:27.003Z,1720081,lucasrennanh@gmail.com,778154419,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T19:12:27.013Z,1720081,lucasrennanh@gmail.com,778154419,included,-1
+2026-11-27T19:12:47.208Z,1720081,lucasrennanh@gmail.com,778154588,included,1
+2026-11-27T19:13:13.630Z,1720081,lucasrennanh@gmail.com,778154277,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T19:13:13.638Z,1720081,lucasrennanh@gmail.com,778154277,included,-1
+2026-11-27T19:17:36.320Z,1720081,lucasrennanh@gmail.com,778154193,included,1
+2026-11-27T19:17:59.313Z,1720081,lucasrennanh@gmail.com,778154436,included,1
+2026-11-27T19:18:51.429Z,1720081,lucasrennanh@gmail.com,778154376,included,1
+2026-11-27T19:19:15.049Z,1720081,lucasrennanh@gmail.com,778154370,included,1
+2026-11-27T19:19:35.076Z,1720081,lucasrennanh@gmail.com,778154602,included,1
+2026-11-27T19:19:53.002Z,1720081,lucasrennanh@gmail.com,778154286,included,1
+2026-11-27T19:20:37.909Z,1720081,lucasrennanh@gmail.com,778154246,included,1
+2026-11-27T19:21:09.944Z,1720081,lucasrennanh@gmail.com,778154359,included,1
+2026-11-27T19:21:29.988Z,1720081,lucasrennanh@gmail.com,778154364,included,1
+2026-11-27T19:21:57.741Z,1720081,lucasrennanh@gmail.com,778154295,included,1
+2026-11-27T19:22:17.896Z,1720081,lucasrennanh@gmail.com,778154268,included,1
+2026-11-27T19:22:51.108Z,1720081,lucasrennanh@gmail.com,778154258,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T19:22:51.117Z,1720081,lucasrennanh@gmail.com,778154258,included,-1
+2026-11-27T19:23:13.915Z,1720081,lucasrennanh@gmail.com,778154555,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T19:23:13.924Z,1720081,lucasrennanh@gmail.com,778154555,included,-1
+2026-11-27T19:23:32.974Z,1720081,lucasrennanh@gmail.com,778154459,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T19:23:32.983Z,1720081,lucasrennanh@gmail.com,778154459,included,-1
+2026-11-27T19:24:00.444Z,1720081,lucasrennanh@gmail.com,778154530,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T19:24:00.455Z,1720081,lucasrennanh@gmail.com,778154530,included,-1
+2026-11-27T19:25:26.894Z,1720081,lucasrennanh@gmail.com,778154227,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T19:25:26.920Z,1720081,lucasrennanh@gmail.com,778154227,included,-1
+2026-11-27T19:25:48.412Z,1720081,lucasrennanh@gmail.com,778154604,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T19:25:48.510Z,1720081,lucasrennanh@gmail.com,778154604,included,-1
+2026-11-27T19:26:11.624Z,1720081,lucasrennanh@gmail.com,778154323,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T19:26:11.635Z,1720081,lucasrennanh@gmail.com,778154323,included,-1
+2026-11-27T19:26:35.148Z,1720081,lucasrennanh@gmail.com,778154420,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T19:26:35.156Z,1720081,lucasrennanh@gmail.com,778154420,included,-1
+2026-11-27T19:26:54.593Z,1720081,lucasrennanh@gmail.com,778154220,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T19:26:54.601Z,1720081,lucasrennanh@gmail.com,778154220,included,-1
+2026-11-27T19:27:16.420Z,1720081,lucasrennanh@gmail.com,778154547,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T19:27:16.429Z,1720081,lucasrennanh@gmail.com,778154547,included,-1
+2026-11-27T19:27:39.609Z,1720081,lucasrennanh@gmail.com,778154463,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T19:27:39.645Z,1720081,lucasrennanh@gmail.com,778154463,included,-1
+2026-11-27T19:28:01.406Z,1720081,lucasrennanh@gmail.com,778154612,included,1
+2026-11-27T19:28:31.839Z,1720081,lucasrennanh@gmail.com,778154308,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-27T19:28:31.848Z,1720081,lucasrennanh@gmail.com,778154308,included,-1
+2026-11-28T13:00:48.321Z,1720060,valterjunior@alunos.utfpr.edu.br,778154402,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-28T13:00:48.354Z,1720060,valterjunior@alunos.utfpr.edu.br,778154402,included,-1
+2026-11-28T13:01:44.518Z,1720060,valterjunior@alunos.utfpr.edu.br,778154449,note-30501800,1
+2026-11-28T13:01:48.959Z,1720060,valterjunior@alunos.utfpr.edu.br,778154449,included,1
+2026-11-28T13:02:23.281Z,1720060,valterjunior@alunos.utfpr.edu.br,778154269,included,1
+2026-11-28T13:02:40.060Z,1720060,valterjunior@alunos.utfpr.edu.br,778154269,note-30501831,1
+2026-11-28T13:03:26.443Z,1720060,valterjunior@alunos.utfpr.edu.br,778154190,"""__EXR__E3 no model or metric (opinion or policy only)""",1
+2026-11-28T13:03:26.453Z,1720060,valterjunior@alunos.utfpr.edu.br,778154190,included,-1
+2026-11-28T13:04:55.666Z,1720060,valterjunior@alunos.utfpr.edu.br,778154413,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-28T13:04:55.677Z,1720060,valterjunior@alunos.utfpr.edu.br,778154413,included,-1
+2026-11-28T13:05:33.724Z,1720060,valterjunior@alunos.utfpr.edu.br,778154413,included,1
+2026-11-28T13:06:50.868Z,1720060,valterjunior@alunos.utfpr.edu.br,778154413,included,-1
+2026-11-28T13:07:13.463Z,1720060,valterjunior@alunos.utfpr.edu.br,778154639,included,1
+2026-11-28T13:07:18.202Z,1720060,valterjunior@alunos.utfpr.edu.br,778154639,note-30501950,1
+2026-11-28T13:07:46.573Z,1720060,valterjunior@alunos.utfpr.edu.br,778154476,included,-1
+2026-11-28T13:07:54.041Z,1720060,valterjunior@alunos.utfpr.edu.br,778154476,note-30501969,1
+2026-11-28T13:08:03.313Z,1720060,valterjunior@alunos.utfpr.edu.br,778154476,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-28T13:08:03.322Z,1720060,valterjunior@alunos.utfpr.edu.br,778154476,included,-1
+2026-11-28T13:08:33.260Z,1720060,valterjunior@alunos.utfpr.edu.br,778154457,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-28T13:08:33.269Z,1720060,valterjunior@alunos.utfpr.edu.br,778154457,included,-1
+2026-11-28T13:08:39.732Z,1720060,valterjunior@alunos.utfpr.edu.br,778154457,note-30501989,1
+2026-11-28T13:09:26.454Z,1720060,valterjunior@alunos.utfpr.edu.br,778154485,"""__EXR__E3 no model or metric (opinion or policy only)""",1
+2026-11-28T13:09:26.464Z,1720060,valterjunior@alunos.utfpr.edu.br,778154485,included,-1
+2026-11-28T13:09:32.224Z,1720060,valterjunior@alunos.utfpr.edu.br,778154485,note-30502022,1
+2026-11-28T13:10:18.265Z,1720060,valterjunior@alunos.utfpr.edu.br,778154461,included,1
+2026-11-28T13:10:24.490Z,1720060,valterjunior@alunos.utfpr.edu.br,778154461,note-30502048,1
+2026-11-28T13:34:14.924Z,1720060,valterjunior@alunos.utfpr.edu.br,778154396,note-30502784,1
+2026-11-28T13:34:42.214Z,1720060,valterjunior@alunos.utfpr.edu.br,778154396,"""regional""",1
+2026-11-28T13:34:58.643Z,1720060,valterjunior@alunos.utfpr.edu.br,778154396,"""dissertação""",1
+2026-11-28T13:35:03.185Z,1720060,valterjunior@alunos.utfpr.edu.br,778154396,included,1
+2026-11-28T13:36:57.091Z,1720060,valterjunior@alunos.utfpr.edu.br,778154317,note-30502879,1
+2026-11-28T13:36:57.929Z,1720060,valterjunior@alunos.utfpr.edu.br,778154317,included,0
+2026-11-28T13:37:38.214Z,1720060,valterjunior@alunos.utfpr.edu.br,778154500,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-28T13:37:38.228Z,1720060,valterjunior@alunos.utfpr.edu.br,778154500,included,-1
+2026-11-28T13:38:20.428Z,1720060,valterjunior@alunos.utfpr.edu.br,778154450,note-30502927,1
+2026-11-28T13:38:21.436Z,1720060,valterjunior@alunos.utfpr.edu.br,778154450,included,1
+2026-11-28T13:38:56.157Z,1720060,valterjunior@alunos.utfpr.edu.br,778154196,note-30502955,1
+2026-11-28T13:39:03.229Z,1720060,valterjunior@alunos.utfpr.edu.br,778154196,"""dissertação""",1
+2026-11-28T13:39:03.240Z,1720060,valterjunior@alunos.utfpr.edu.br,778154196,"""regional""",1
+2026-11-28T13:39:32.997Z,1720060,valterjunior@alunos.utfpr.edu.br,778154534,included,1
+2026-11-28T13:39:38.706Z,1720060,valterjunior@alunos.utfpr.edu.br,778154196,included,1
+2026-11-28T13:40:12.972Z,1720060,valterjunior@alunos.utfpr.edu.br,778154534,note-30503012,1
+2026-11-28T13:40:44.748Z,1720060,valterjunior@alunos.utfpr.edu.br,778154400,note-30503039,1
+2026-11-28T13:40:49.526Z,1720060,valterjunior@alunos.utfpr.edu.br,778154400,"""dissertação""",1
+2026-11-28T13:40:49.618Z,1720060,valterjunior@alunos.utfpr.edu.br,778154400,"""regional""",1
+2026-11-28T13:40:50.758Z,1720060,valterjunior@alunos.utfpr.edu.br,778154400,included,1
+2026-11-28T13:41:18.845Z,1720060,valterjunior@alunos.utfpr.edu.br,778154596,note-30503062,1
+2026-11-28T13:41:19.888Z,1720060,valterjunior@alunos.utfpr.edu.br,778154596,included,1
+2026-11-28T13:41:43.259Z,1720060,valterjunior@alunos.utfpr.edu.br,778154357,note-30503083,1
+2026-11-28T13:41:53.368Z,1720060,valterjunior@alunos.utfpr.edu.br,778154357,included,1
+2026-11-28T13:42:25.055Z,1720060,valterjunior@alunos.utfpr.edu.br,778154360,note-30503119,1
+2026-11-28T13:42:26.188Z,1720060,valterjunior@alunos.utfpr.edu.br,778154360,included,1
+2026-11-28T13:44:11.594Z,1720060,valterjunior@alunos.utfpr.edu.br,778154509,note-30503195,1
+2026-11-28T13:44:12.139Z,1720060,valterjunior@alunos.utfpr.edu.br,778154509,included,1
+2026-11-28T13:44:43.458Z,1720060,valterjunior@alunos.utfpr.edu.br,778154351,note-30503228,1
+2026-11-28T13:44:45.047Z,1720060,valterjunior@alunos.utfpr.edu.br,778154351,included,0
+2026-11-28T13:45:19.155Z,1720060,valterjunior@alunos.utfpr.edu.br,778154423,note-30503246,1
+2026-11-28T13:45:20.008Z,1720060,valterjunior@alunos.utfpr.edu.br,778154423,included,1
+2026-11-28T13:45:52.682Z,1720060,valterjunior@alunos.utfpr.edu.br,778154446,note-30503273,1
+2026-11-28T13:45:53.761Z,1720060,valterjunior@alunos.utfpr.edu.br,778154446,included,1
+2026-11-28T13:46:28.606Z,1720060,valterjunior@alunos.utfpr.edu.br,778154452,note-30503304,1
+2026-11-28T13:46:29.072Z,1720060,valterjunior@alunos.utfpr.edu.br,778154452,included,1
+2026-11-28T13:46:56.682Z,1720060,valterjunior@alunos.utfpr.edu.br,778154637,note-30503325,1
+2026-11-28T13:46:57.964Z,1720060,valterjunior@alunos.utfpr.edu.br,778154637,included,1
+2026-11-28T13:47:27.058Z,1720060,valterjunior@alunos.utfpr.edu.br,778154498,note-30503354,1
+2026-11-28T13:47:30.889Z,1720060,valterjunior@alunos.utfpr.edu.br,778154498,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-28T13:47:30.898Z,1720060,valterjunior@alunos.utfpr.edu.br,778154498,included,-1
+2026-11-28T13:49:42.282Z,1720060,valterjunior@alunos.utfpr.edu.br,778154498,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-28T13:49:42.310Z,1720060,valterjunior@alunos.utfpr.edu.br,778154498,included,-1
+2026-11-28T13:49:55.059Z,1720060,valterjunior@alunos.utfpr.edu.br,778154498,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-28T13:52:17.851Z,1720060,valterjunior@alunos.utfpr.edu.br,778154500,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-28T13:52:17.860Z,1720060,valterjunior@alunos.utfpr.edu.br,778154500,included,-1
+2026-11-28T13:52:17.868Z,1720060,valterjunior@alunos.utfpr.edu.br,778154500,"""__EXR__E1 other mode or infrastructure""",deleted
+2026-11-28T13:53:15.506Z,1720060,valterjunior@alunos.utfpr.edu.br,778154343,note-30503574,1
+2026-11-28T13:53:18.372Z,1720060,valterjunior@alunos.utfpr.edu.br,778154343,"""dissertação""",1
+2026-11-28T13:53:19.603Z,1720060,valterjunior@alunos.utfpr.edu.br,778154343,included,1
+2026-11-28T13:53:54.055Z,1720060,valterjunior@alunos.utfpr.edu.br,778154470,note-30503598,1
+2026-11-28T13:53:55.208Z,1720060,valterjunior@alunos.utfpr.edu.br,778154470,included,1
+2026-11-28T13:54:25.497Z,1720060,valterjunior@alunos.utfpr.edu.br,778154605,note-30503621,1
+2026-11-28T13:54:26.592Z,1720060,valterjunior@alunos.utfpr.edu.br,778154605,included,1
+2026-11-28T13:54:54.365Z,1720060,valterjunior@alunos.utfpr.edu.br,778154415,note-30503647,1
+2026-11-28T13:54:55.161Z,1720060,valterjunior@alunos.utfpr.edu.br,778154415,included,1
+2026-11-28T13:55:18.600Z,1720060,valterjunior@alunos.utfpr.edu.br,778154618,note-30503666,1
+2026-11-28T13:55:19.412Z,1720060,valterjunior@alunos.utfpr.edu.br,778154618,included,1
+2026-11-28T13:55:42.054Z,1720060,valterjunior@alunos.utfpr.edu.br,778154569,note-30503692,1
+2026-11-28T13:55:43.293Z,1720060,valterjunior@alunos.utfpr.edu.br,778154569,included,1
+2026-11-28T13:56:06.328Z,1720060,valterjunior@alunos.utfpr.edu.br,778154524,note-30503708,1
+2026-11-28T13:56:22.636Z,1720060,valterjunior@alunos.utfpr.edu.br,778154524,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-28T13:56:22.644Z,1720060,valterjunior@alunos.utfpr.edu.br,778154524,included,-1
+2026-11-28T14:02:45.688Z,1720060,valterjunior@alunos.utfpr.edu.br,778154231,note-30504017,1
+2026-11-28T14:02:46.129Z,1720060,valterjunior@alunos.utfpr.edu.br,778154231,included,1
+2026-11-28T14:03:14.290Z,1720060,valterjunior@alunos.utfpr.edu.br,778154607,note-30504036,1
+2026-11-28T14:03:18.879Z,1720060,valterjunior@alunos.utfpr.edu.br,778154607,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-28T14:03:18.898Z,1720060,valterjunior@alunos.utfpr.edu.br,778154607,included,-1
+2026-11-28T14:04:06.227Z,1720060,valterjunior@alunos.utfpr.edu.br,778154431,note-30504062,1
+2026-11-28T14:04:08.943Z,1720060,valterjunior@alunos.utfpr.edu.br,778154431,"""dissertação""",1
+2026-11-28T14:04:11.170Z,1720060,valterjunior@alunos.utfpr.edu.br,778154431,included,0
+2026-11-28T14:05:14.044Z,1720060,valterjunior@alunos.utfpr.edu.br,778154606,note-30504095,1
+2026-11-28T14:05:15.774Z,1720060,valterjunior@alunos.utfpr.edu.br,778154606,included,-1
+2026-11-28T14:05:23.152Z,1720060,valterjunior@alunos.utfpr.edu.br,778154606,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-28T14:05:23.159Z,1720060,valterjunior@alunos.utfpr.edu.br,778154606,included,-1
+2026-11-28T14:05:47.084Z,1720060,valterjunior@alunos.utfpr.edu.br,778154229,note-30504113,1
+2026-11-28T14:05:50.143Z,1720060,valterjunior@alunos.utfpr.edu.br,778154229,included,1
+2026-11-28T14:06:16.569Z,1720060,valterjunior@alunos.utfpr.edu.br,778154417,note-30504131,1
+2026-11-28T14:06:17.292Z,1720060,valterjunior@alunos.utfpr.edu.br,778154417,included,1
+2026-11-28T22:21:18.338Z,1720060,valterjunior@alunos.utfpr.edu.br,778154411,note-30520148,1
+2026-11-28T22:21:19.473Z,1720060,valterjunior@alunos.utfpr.edu.br,778154411,included,1
+2026-11-28T22:21:50.284Z,1720060,valterjunior@alunos.utfpr.edu.br,778154544,note-30520165,1
+2026-11-28T22:21:53.834Z,1720060,valterjunior@alunos.utfpr.edu.br,778154544,"""dissertação""",1
+2026-11-28T22:21:53.843Z,1720060,valterjunior@alunos.utfpr.edu.br,778154544,"""regional""",1
+2026-11-28T22:21:55.780Z,1720060,valterjunior@alunos.utfpr.edu.br,778154544,included,1
+2026-11-28T22:22:33.101Z,1720060,valterjunior@alunos.utfpr.edu.br,778154531,note-30520200,1
+2026-11-28T22:22:34.158Z,1720060,valterjunior@alunos.utfpr.edu.br,778154531,included,1
+2026-11-28T22:23:21.565Z,1720060,valterjunior@alunos.utfpr.edu.br,778154434,note-30520247,1
+2026-11-28T22:23:21.858Z,1720060,valterjunior@alunos.utfpr.edu.br,778154434,included,1
+2026-11-28T22:23:58.172Z,1720060,valterjunior@alunos.utfpr.edu.br,778154287,note-30520274,1
+2026-11-28T22:24:01.148Z,1720060,valterjunior@alunos.utfpr.edu.br,778154287,"""dissertação""",1
+2026-11-28T22:24:01.156Z,1720060,valterjunior@alunos.utfpr.edu.br,778154287,"""regional""",1
+2026-11-28T22:24:02.021Z,1720060,valterjunior@alunos.utfpr.edu.br,778154287,included,1
+2026-11-28T22:24:34.883Z,1720060,valterjunior@alunos.utfpr.edu.br,778154539,note-30520302,1
+2026-11-28T22:24:38.353Z,1720060,valterjunior@alunos.utfpr.edu.br,778154539,"""dissertação""",1
+2026-11-28T22:24:38.360Z,1720060,valterjunior@alunos.utfpr.edu.br,778154539,"""regional""",1
+2026-11-28T22:24:39.557Z,1720060,valterjunior@alunos.utfpr.edu.br,778154539,included,1
+2026-11-28T22:25:12.696Z,1720060,valterjunior@alunos.utfpr.edu.br,778154468,note-30520338,1
+2026-11-28T22:25:13.756Z,1720060,valterjunior@alunos.utfpr.edu.br,778154468,included,1
+2026-11-28T22:25:41.442Z,1720060,valterjunior@alunos.utfpr.edu.br,778154540,note-30520367,1
+2026-11-28T22:25:42.060Z,1720060,valterjunior@alunos.utfpr.edu.br,778154540,included,1
+2026-11-28T22:26:16.619Z,1720060,valterjunior@alunos.utfpr.edu.br,778154215,note-30520389,1
+2026-11-28T22:26:29.437Z,1720060,valterjunior@alunos.utfpr.edu.br,778154215,included,1
+2026-11-28T22:31:46.903Z,1720060,valterjunior@alunos.utfpr.edu.br,778154525,note-30520632,1
+2026-11-28T22:31:53.136Z,1720060,valterjunior@alunos.utfpr.edu.br,778154525,"""dissertação""",1
+2026-11-28T22:32:05.228Z,1720060,valterjunior@alunos.utfpr.edu.br,778154525,"""__EXR__E3 no model or metric (opinion or policy only)""",1
+2026-11-28T22:32:05.237Z,1720060,valterjunior@alunos.utfpr.edu.br,778154525,included,-1
+2026-11-28T22:32:35.420Z,1720060,valterjunior@alunos.utfpr.edu.br,778154563,note-30520658,1
+2026-11-28T22:32:37.185Z,1720060,valterjunior@alunos.utfpr.edu.br,778154563,included,1
+2026-11-28T22:33:23.777Z,1720060,valterjunior@alunos.utfpr.edu.br,778154542,note-30520695,1
+2026-11-28T22:33:31.500Z,1720060,valterjunior@alunos.utfpr.edu.br,778154542,included,0
+2026-11-28T22:34:23.930Z,1720060,valterjunior@alunos.utfpr.edu.br,778154232,note-30520738,1
+2026-11-28T22:34:32.896Z,1720060,valterjunior@alunos.utfpr.edu.br,778154232,"""dissertação""",1
+2026-11-28T22:34:32.904Z,1720060,valterjunior@alunos.utfpr.edu.br,778154232,"""regional""",1
+2026-11-28T22:34:40.270Z,1720060,valterjunior@alunos.utfpr.edu.br,778154232,included,1
+2026-11-28T22:35:16.862Z,1720060,valterjunior@alunos.utfpr.edu.br,778154519,note-30520781,1
+2026-11-28T22:35:19.728Z,1720060,valterjunior@alunos.utfpr.edu.br,778154519,included,1
+2026-11-28T22:35:46.653Z,1720060,valterjunior@alunos.utfpr.edu.br,778154347,note-30520806,1
+2026-11-28T22:35:50.967Z,1720060,valterjunior@alunos.utfpr.edu.br,778154347,"""__EXR__E3 no model or metric (opinion or policy only)""",1
+2026-11-28T22:35:50.976Z,1720060,valterjunior@alunos.utfpr.edu.br,778154347,included,-1
+2026-11-28T22:36:39.025Z,1720060,valterjunior@alunos.utfpr.edu.br,778154489,note-30520852,1
+2026-11-28T22:36:44.067Z,1720060,valterjunior@alunos.utfpr.edu.br,778154489,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-28T22:36:44.073Z,1720060,valterjunior@alunos.utfpr.edu.br,778154489,included,-1
+2026-11-28T22:37:12.674Z,1720060,valterjunior@alunos.utfpr.edu.br,778154279,note-30520872,1
+2026-11-28T22:37:13.770Z,1720060,valterjunior@alunos.utfpr.edu.br,778154279,included,1
+2026-11-28T22:38:10.552Z,1720060,valterjunior@alunos.utfpr.edu.br,778154469,note-30520896,1
+2026-11-28T22:38:12.426Z,1720060,valterjunior@alunos.utfpr.edu.br,778154469,included,0
+2026-11-28T22:38:36.563Z,1720060,valterjunior@alunos.utfpr.edu.br,778154506,note-30520923,1
+2026-11-28T22:38:44.483Z,1720060,valterjunior@alunos.utfpr.edu.br,778154506,included,1
+2026-11-28T22:39:52.887Z,1720060,valterjunior@alunos.utfpr.edu.br,778154416,note-30520974,1
+2026-11-28T22:39:55.610Z,1720060,valterjunior@alunos.utfpr.edu.br,778154416,"""dissertação""",1
+2026-11-28T22:39:55.618Z,1720060,valterjunior@alunos.utfpr.edu.br,778154416,"""regional""",1
+2026-11-28T22:39:56.516Z,1720060,valterjunior@alunos.utfpr.edu.br,778154416,included,1
+2026-11-28T22:40:33.490Z,1720060,valterjunior@alunos.utfpr.edu.br,778154508,note-30520998,1
+2026-11-28T22:40:40.565Z,1720060,valterjunior@alunos.utfpr.edu.br,778154508,included,1
+2026-11-28T22:41:27.987Z,1720060,valterjunior@alunos.utfpr.edu.br,778154561,note-30521035,1
+2026-11-28T22:41:29.471Z,1720060,valterjunior@alunos.utfpr.edu.br,778154561,included,1
+2026-11-28T22:41:56.935Z,1720060,valterjunior@alunos.utfpr.edu.br,778154628,note-30521050,1
+2026-11-28T22:41:59.344Z,1720060,valterjunior@alunos.utfpr.edu.br,778154628,"""regional""",1
+2026-11-28T22:42:23.813Z,1720060,valterjunior@alunos.utfpr.edu.br,778154628,included,1
+2026-11-28T22:42:52.433Z,1720060,valterjunior@alunos.utfpr.edu.br,778154401,note-30521091,1
+2026-11-28T22:42:55.425Z,1720060,valterjunior@alunos.utfpr.edu.br,778154401,"""dissertação""",1
+2026-11-28T22:42:55.436Z,1720060,valterjunior@alunos.utfpr.edu.br,778154401,"""regional""",1
+2026-11-28T22:42:56.819Z,1720060,valterjunior@alunos.utfpr.edu.br,778154401,included,1
+2026-11-28T22:43:58.567Z,1720060,valterjunior@alunos.utfpr.edu.br,778154426,note-30521127,1
+2026-11-28T22:44:01.612Z,1720060,valterjunior@alunos.utfpr.edu.br,778154426,"""dissertação""",1
+2026-11-28T22:44:01.621Z,1720060,valterjunior@alunos.utfpr.edu.br,778154426,"""regional""",1
+2026-11-28T22:44:14.065Z,1720060,valterjunior@alunos.utfpr.edu.br,778154426,included,1
+2026-11-28T22:44:41.992Z,1720060,valterjunior@alunos.utfpr.edu.br,778154533,note-30521142,1
+2026-11-28T22:45:10.762Z,1720060,valterjunior@alunos.utfpr.edu.br,778154533,note-30521159,1
+2026-11-28T22:45:13.194Z,1720060,valterjunior@alunos.utfpr.edu.br,778154533,included,1
+2026-11-28T22:48:55.720Z,1720060,valterjunior@alunos.utfpr.edu.br,778154475,note-30521284,1
+2026-11-28T22:48:57.068Z,1720060,valterjunior@alunos.utfpr.edu.br,778154475,included,1
+2026-11-28T22:49:28.142Z,1720060,valterjunior@alunos.utfpr.edu.br,778154421,note-30521300,1
+2026-11-28T22:49:28.981Z,1720060,valterjunior@alunos.utfpr.edu.br,778154421,included,1
+2026-11-28T22:49:52.367Z,1720060,valterjunior@alunos.utfpr.edu.br,778154346,note-30521315,1
+2026-11-28T22:49:53.208Z,1720060,valterjunior@alunos.utfpr.edu.br,778154346,included,1
+2026-11-28T22:50:42.465Z,1720060,valterjunior@alunos.utfpr.edu.br,778154593,note-30521340,1
+2026-11-28T22:50:42.807Z,1720060,valterjunior@alunos.utfpr.edu.br,778154593,included,1
+2026-11-28T22:51:19.310Z,1720060,valterjunior@alunos.utfpr.edu.br,778154567,note-30521365,1
+2026-11-28T22:51:22.090Z,1720060,valterjunior@alunos.utfpr.edu.br,778154567,"""dissertação""",1
+2026-11-28T22:51:23.036Z,1720060,valterjunior@alunos.utfpr.edu.br,778154567,included,1
+2026-11-28T22:51:56.533Z,1720060,valterjunior@alunos.utfpr.edu.br,778154630,note-30521385,1
+2026-11-28T22:51:58.158Z,1720060,valterjunior@alunos.utfpr.edu.br,778154630,included,-1
+2026-11-28T22:52:07.301Z,1720060,valterjunior@alunos.utfpr.edu.br,778154630,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-28T22:52:07.361Z,1720060,valterjunior@alunos.utfpr.edu.br,778154630,included,-1
+2026-11-28T22:52:55.112Z,1720060,valterjunior@alunos.utfpr.edu.br,778154614,note-30521423,1
+2026-11-28T22:53:00.838Z,1720060,valterjunior@alunos.utfpr.edu.br,778154614,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-28T22:53:00.847Z,1720060,valterjunior@alunos.utfpr.edu.br,778154614,included,-1
+2026-11-28T22:53:32.470Z,1720060,valterjunior@alunos.utfpr.edu.br,778154341,note-30521446,1
+2026-11-28T22:53:35.443Z,1720060,valterjunior@alunos.utfpr.edu.br,778154341,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-28T22:53:35.453Z,1720060,valterjunior@alunos.utfpr.edu.br,778154341,included,-1
+2026-11-28T22:53:56.809Z,1720060,valterjunior@alunos.utfpr.edu.br,778154324,note-30521457,1
+2026-11-28T22:53:58.127Z,1720060,valterjunior@alunos.utfpr.edu.br,778154324,included,1
+2026-11-28T22:54:24.172Z,1720060,valterjunior@alunos.utfpr.edu.br,778154403,note-30521480,1
+2026-11-28T22:54:28.227Z,1720060,valterjunior@alunos.utfpr.edu.br,778154403,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-28T22:54:28.237Z,1720060,valterjunior@alunos.utfpr.edu.br,778154403,included,-1
+2026-11-28T22:54:58.636Z,1720060,valterjunior@alunos.utfpr.edu.br,778154556,note-30521505,1
+2026-11-28T22:55:03.139Z,1720060,valterjunior@alunos.utfpr.edu.br,778154556,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-28T22:55:03.148Z,1720060,valterjunior@alunos.utfpr.edu.br,778154556,included,-1
+2026-11-28T22:55:31.808Z,1720060,valterjunior@alunos.utfpr.edu.br,778154443,note-30521527,1
+2026-11-28T22:55:32.759Z,1720060,valterjunior@alunos.utfpr.edu.br,778154443,included,0
+2026-11-28T22:55:56.383Z,1720060,valterjunior@alunos.utfpr.edu.br,778154529,note-30521545,1
+2026-11-28T22:55:59.786Z,1720060,valterjunior@alunos.utfpr.edu.br,778154529,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-28T22:55:59.794Z,1720060,valterjunior@alunos.utfpr.edu.br,778154529,included,-1
+2026-11-28T22:56:36.316Z,1720060,valterjunior@alunos.utfpr.edu.br,778154291,note-30521565,1
+2026-11-28T22:56:43.175Z,1720060,valterjunior@alunos.utfpr.edu.br,778154291,included,1
+2026-11-28T22:57:15.069Z,1720060,valterjunior@alunos.utfpr.edu.br,778154462,note-30521588,1
+2026-11-28T22:57:17.931Z,1720060,valterjunior@alunos.utfpr.edu.br,778154462,"""dissertação""",1
+2026-11-28T22:57:17.939Z,1720060,valterjunior@alunos.utfpr.edu.br,778154462,"""regional""",1
+2026-11-28T22:57:19.534Z,1720060,valterjunior@alunos.utfpr.edu.br,778154462,included,1
+2026-11-28T22:58:06.528Z,1720060,valterjunior@alunos.utfpr.edu.br,778154634,note-30521614,1
+2026-11-28T22:58:08.679Z,1720060,valterjunior@alunos.utfpr.edu.br,778154634,"""regional""",1
+2026-11-28T22:58:17.838Z,1720060,valterjunior@alunos.utfpr.edu.br,778154634,included,1
+2026-11-28T22:58:41.225Z,1720060,valterjunior@alunos.utfpr.edu.br,778154304,note-30521637,1
+2026-11-28T22:58:43.452Z,1720060,valterjunior@alunos.utfpr.edu.br,778154304,included,1
+2026-11-28T22:59:15.270Z,1720060,valterjunior@alunos.utfpr.edu.br,778154276,note-30521664,1
+2026-11-28T22:59:23.615Z,1720060,valterjunior@alunos.utfpr.edu.br,778154276,"""GOLD""",1
+2026-11-28T22:59:27.970Z,1720060,valterjunior@alunos.utfpr.edu.br,778154276,"""dissertação""",1
+2026-11-28T22:59:30.557Z,1720060,valterjunior@alunos.utfpr.edu.br,778154276,included,1
+2026-11-28T23:00:18.040Z,1720060,valterjunior@alunos.utfpr.edu.br,778154590,note-30521706,1
+2026-11-28T23:00:22.222Z,1720060,valterjunior@alunos.utfpr.edu.br,778154590,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-28T23:00:22.230Z,1720060,valterjunior@alunos.utfpr.edu.br,778154590,included,-1
+2026-11-28T23:00:49.052Z,1720060,valterjunior@alunos.utfpr.edu.br,778154245,note-30521729,1
+2026-11-28T23:00:50.033Z,1720060,valterjunior@alunos.utfpr.edu.br,778154245,included,1
+2026-11-28T23:01:14.482Z,1720060,valterjunior@alunos.utfpr.edu.br,778154576,note-30521747,1
+2026-11-28T23:01:19.363Z,1720060,valterjunior@alunos.utfpr.edu.br,778154576,included,1
+2026-11-28T23:01:46.913Z,1720060,valterjunior@alunos.utfpr.edu.br,778154221,note-30521769,1
+2026-11-28T23:01:55.467Z,1720060,valterjunior@alunos.utfpr.edu.br,778154221,"""dissertação""",1
+2026-11-28T23:01:57.334Z,1720060,valterjunior@alunos.utfpr.edu.br,778154221,included,1
+2026-11-28T23:02:22.654Z,1720060,valterjunior@alunos.utfpr.edu.br,778154472,note-30521790,1
+2026-11-28T23:02:26.144Z,1720060,valterjunior@alunos.utfpr.edu.br,778154472,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-28T23:02:26.152Z,1720060,valterjunior@alunos.utfpr.edu.br,778154472,included,-1
+2026-11-28T23:02:56.006Z,1720060,valterjunior@alunos.utfpr.edu.br,778154243,note-30521814,1
+2026-11-28T23:03:05.597Z,1720060,valterjunior@alunos.utfpr.edu.br,778154243,included,1
+2026-11-28T23:13:48.515Z,1720060,valterjunior@alunos.utfpr.edu.br,778154299,note-30522176,1
+2026-11-28T23:13:54.403Z,1720060,valterjunior@alunos.utfpr.edu.br,778154299,"""regional""",1
+2026-11-28T23:13:55.281Z,1720060,valterjunior@alunos.utfpr.edu.br,778154299,included,1
+2026-11-28T23:14:21.796Z,1720060,valterjunior@alunos.utfpr.edu.br,778154624,note-30522198,1
+2026-11-28T23:14:21.982Z,1720060,valterjunior@alunos.utfpr.edu.br,778154624,included,1
+2026-11-28T23:14:52.638Z,1720060,valterjunior@alunos.utfpr.edu.br,778154484,note-30522215,1
+2026-11-28T23:15:02.631Z,1720060,valterjunior@alunos.utfpr.edu.br,778154484,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-28T23:15:02.639Z,1720060,valterjunior@alunos.utfpr.edu.br,778154484,included,-1
+2026-11-28T23:15:34.237Z,1720060,valterjunior@alunos.utfpr.edu.br,778154348,note-30522236,1
+2026-11-28T23:15:36.960Z,1720060,valterjunior@alunos.utfpr.edu.br,778154348,"""hazmat""",1
+2026-11-28T23:15:58.117Z,1720060,valterjunior@alunos.utfpr.edu.br,778154348,included,1
+2026-11-28T23:16:21.731Z,1720060,valterjunior@alunos.utfpr.edu.br,778154442,note-30522260,1
+2026-11-28T23:16:24.828Z,1720060,valterjunior@alunos.utfpr.edu.br,778154442,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-28T23:16:24.838Z,1720060,valterjunior@alunos.utfpr.edu.br,778154442,included,-1
+2026-11-28T23:16:51.225Z,1720060,valterjunior@alunos.utfpr.edu.br,778154363,note-30522274,1
+2026-11-28T23:16:52.035Z,1720060,valterjunior@alunos.utfpr.edu.br,778154363,included,1
+2026-11-28T23:17:21.672Z,1720060,valterjunior@alunos.utfpr.edu.br,778154345,included,1
+2026-11-28T23:17:26.994Z,1720060,valterjunior@alunos.utfpr.edu.br,778154345,note-30522293,1
+2026-11-28T23:17:49.416Z,1720060,valterjunior@alunos.utfpr.edu.br,778154565,note-30522300,1
+2026-11-28T23:17:51.270Z,1720060,valterjunior@alunos.utfpr.edu.br,778154565,included,1
+2026-11-28T23:18:25.627Z,1720060,valterjunior@alunos.utfpr.edu.br,778154635,note-30522318,1
+2026-11-28T23:18:33.900Z,1720060,valterjunior@alunos.utfpr.edu.br,778154635,"""GOLD""",1
+2026-11-28T23:18:35.030Z,1720060,valterjunior@alunos.utfpr.edu.br,778154635,included,1
+2026-11-28T23:18:57.230Z,1720060,valterjunior@alunos.utfpr.edu.br,778154515,note-30522333,1
+2026-11-28T23:18:58.900Z,1720060,valterjunior@alunos.utfpr.edu.br,778154515,included,1
+2026-11-29T00:55:48.879Z,1720060,valterjunior@alunos.utfpr.edu.br,778154240,note-30524884,1
+2026-11-29T00:55:51.706Z,1720060,valterjunior@alunos.utfpr.edu.br,778154240,"""regional""",1
+2026-11-29T00:55:53.575Z,1720060,valterjunior@alunos.utfpr.edu.br,778154240,included,1
+2026-11-29T00:56:38.070Z,1720060,valterjunior@alunos.utfpr.edu.br,778154353,note-30524901,1
+2026-11-29T00:56:41.932Z,1720060,valterjunior@alunos.utfpr.edu.br,778154353,"""dissertação""",1
+2026-11-29T00:56:41.961Z,1720060,valterjunior@alunos.utfpr.edu.br,778154353,"""regional""",1
+2026-11-29T00:56:43.808Z,1720060,valterjunior@alunos.utfpr.edu.br,778154353,included,1
+2026-11-29T00:57:10.932Z,1720060,valterjunior@alunos.utfpr.edu.br,778154352,note-30524918,1
+2026-11-29T00:57:12.361Z,1720060,valterjunior@alunos.utfpr.edu.br,778154352,included,1
+2026-11-29T00:57:56.466Z,1720060,valterjunior@alunos.utfpr.edu.br,778154362,note-30524939,1
+2026-11-29T00:57:57.968Z,1720060,valterjunior@alunos.utfpr.edu.br,778154362,included,1
+2026-11-29T00:58:19.960Z,1720060,valterjunior@alunos.utfpr.edu.br,778154230,note-30524945,1
+2026-11-29T00:58:26.056Z,1720060,valterjunior@alunos.utfpr.edu.br,778154230,"""regional""",1
+2026-11-29T00:58:26.956Z,1720060,valterjunior@alunos.utfpr.edu.br,778154230,included,1
+2026-11-29T00:59:22.950Z,1720060,valterjunior@alunos.utfpr.edu.br,778154594,note-30524965,1
+2026-11-29T00:59:33.749Z,1720060,valterjunior@alunos.utfpr.edu.br,778154594,"""dissertação""",1
+2026-11-29T00:59:35.152Z,1720060,valterjunior@alunos.utfpr.edu.br,778154594,included,1
+2026-11-29T01:00:04.994Z,1720060,valterjunior@alunos.utfpr.edu.br,778154619,note-30524977,1
+2026-11-29T01:00:08.193Z,1720060,valterjunior@alunos.utfpr.edu.br,778154619,"""dissertação""",1
+2026-11-29T01:00:08.202Z,1720060,valterjunior@alunos.utfpr.edu.br,778154619,"""regional""",1
+2026-11-29T01:00:15.269Z,1720060,valterjunior@alunos.utfpr.edu.br,778154619,included,1
+2026-11-29T01:00:53.633Z,1720060,valterjunior@alunos.utfpr.edu.br,778154382,note-30524996,1
+2026-11-29T01:00:54.684Z,1720060,valterjunior@alunos.utfpr.edu.br,778154382,included,1
+2026-11-29T01:01:36.268Z,1720060,valterjunior@alunos.utfpr.edu.br,778154477,note-30525016,1
+2026-11-29T01:01:39.860Z,1720060,valterjunior@alunos.utfpr.edu.br,778154477,included,1
+2026-11-29T01:02:35.819Z,1720060,valterjunior@alunos.utfpr.edu.br,778154554,note-30525041,1
+2026-11-29T01:02:37.588Z,1720060,valterjunior@alunos.utfpr.edu.br,778154554,included,1
+2026-11-29T01:05:12.711Z,1720060,valterjunior@alunos.utfpr.edu.br,778154383,note-30525091,1
+2026-11-29T01:05:13.353Z,1720060,valterjunior@alunos.utfpr.edu.br,778154383,included,0
+2026-11-29T01:06:04.221Z,1720060,valterjunior@alunos.utfpr.edu.br,778154366,note-30525106,1
+2026-11-29T01:06:07.842Z,1720060,valterjunior@alunos.utfpr.edu.br,778154366,"""__EXR__E3 no model or metric (opinion or policy only)""",1
+2026-11-29T01:06:07.850Z,1720060,valterjunior@alunos.utfpr.edu.br,778154366,included,-1
+2026-11-29T01:06:43.387Z,1720060,valterjunior@alunos.utfpr.edu.br,778154611,note-30525124,1
+2026-11-29T01:06:46.246Z,1720060,valterjunior@alunos.utfpr.edu.br,778154611,"""dissertação""",1
+2026-11-29T01:06:58.300Z,1720060,valterjunior@alunos.utfpr.edu.br,778154611,included,1
+2026-11-29T01:07:34.459Z,1720060,valterjunior@alunos.utfpr.edu.br,778154432,note-30525140,1
+2026-11-29T01:07:38.229Z,1720060,valterjunior@alunos.utfpr.edu.br,778154432,"""dissertação""",1
+2026-11-29T01:07:38.237Z,1720060,valterjunior@alunos.utfpr.edu.br,778154432,"""regional""",1
+2026-11-29T01:07:39.220Z,1720060,valterjunior@alunos.utfpr.edu.br,778154432,included,1
+2026-11-29T01:08:15.095Z,1720060,valterjunior@alunos.utfpr.edu.br,778154483,note-30525152,1
+2026-11-29T01:08:17.979Z,1720060,valterjunior@alunos.utfpr.edu.br,778154483,"""dissertação""",1
+2026-11-29T01:08:19.478Z,1720060,valterjunior@alunos.utfpr.edu.br,778154483,included,1
+2026-11-29T01:09:16.559Z,1720060,valterjunior@alunos.utfpr.edu.br,778154487,note-30525185,1
+2026-11-29T01:09:24.521Z,1720060,valterjunior@alunos.utfpr.edu.br,778154487,included,1
+2026-11-29T01:09:52.125Z,1720060,valterjunior@alunos.utfpr.edu.br,778154496,note-30525197,1
+2026-11-29T01:09:56.117Z,1720060,valterjunior@alunos.utfpr.edu.br,778154496,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T01:09:56.125Z,1720060,valterjunior@alunos.utfpr.edu.br,778154496,included,-1
+2026-11-29T01:11:06.095Z,1720060,valterjunior@alunos.utfpr.edu.br,778154439,note-30525225,1
+2026-11-29T01:11:09.829Z,1720060,valterjunior@alunos.utfpr.edu.br,778154439,"""dissertação""",1
+2026-11-29T01:11:09.838Z,1720060,valterjunior@alunos.utfpr.edu.br,778154439,"""regional""",1
+2026-11-29T01:11:14.832Z,1720060,valterjunior@alunos.utfpr.edu.br,778154439,included,1
+2026-11-29T01:13:20.925Z,1720060,valterjunior@alunos.utfpr.edu.br,778154372,note-30525291,1
+2026-11-29T01:13:39.710Z,1720060,valterjunior@alunos.utfpr.edu.br,778154372,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-29T01:13:39.718Z,1720060,valterjunior@alunos.utfpr.edu.br,778154372,included,-1
+2026-11-29T01:15:52.413Z,1720060,valterjunior@alunos.utfpr.edu.br,778154336,note-30525340,1
+2026-11-29T01:15:58.605Z,1720060,valterjunior@alunos.utfpr.edu.br,778154336,included,1
+2026-11-29T01:16:32.424Z,1720060,valterjunior@alunos.utfpr.edu.br,778154479,note-30525351,1
+2026-11-29T01:16:33.304Z,1720060,valterjunior@alunos.utfpr.edu.br,778154479,included,1
+2026-11-29T01:17:08.002Z,1720060,valterjunior@alunos.utfpr.edu.br,778154384,note-30525364,1
+2026-11-29T01:17:18.725Z,1720060,valterjunior@alunos.utfpr.edu.br,778154384,included,1
+2026-11-29T01:18:02.583Z,1720060,valterjunior@alunos.utfpr.edu.br,778154282,note-30525380,1
+2026-11-29T01:18:07.434Z,1720060,valterjunior@alunos.utfpr.edu.br,778154282,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T01:18:07.441Z,1720060,valterjunior@alunos.utfpr.edu.br,778154282,included,-1
+2026-11-29T01:18:39.970Z,1720060,valterjunior@alunos.utfpr.edu.br,778154288,note-30525395,1
+2026-11-29T01:18:43.338Z,1720060,valterjunior@alunos.utfpr.edu.br,778154288,"""dissertação""",1
+2026-11-29T01:18:43.344Z,1720060,valterjunior@alunos.utfpr.edu.br,778154288,"""regional""",1
+2026-11-29T01:18:44.213Z,1720060,valterjunior@alunos.utfpr.edu.br,778154288,included,1
+2026-11-29T01:18:44.695Z,1720060,valterjunior@alunos.utfpr.edu.br,778154613,included,1
+2026-11-29T01:19:55.664Z,1720060,valterjunior@alunos.utfpr.edu.br,778154613,note-30525416,1
+2026-11-29T01:20:20.727Z,1720060,valterjunior@alunos.utfpr.edu.br,778154552,note-30525422,1
+2026-11-29T01:20:25.035Z,1720060,valterjunior@alunos.utfpr.edu.br,778154552,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T01:20:25.042Z,1720060,valterjunior@alunos.utfpr.edu.br,778154552,included,-1
+2026-11-29T01:20:48.420Z,1720060,valterjunior@alunos.utfpr.edu.br,778154599,note-30525429,1
+2026-11-29T01:20:51.782Z,1720060,valterjunior@alunos.utfpr.edu.br,778154599,"""dissertação""",1
+2026-11-29T01:20:51.791Z,1720060,valterjunior@alunos.utfpr.edu.br,778154599,"""regional""",1
+2026-11-29T01:20:52.524Z,1720060,valterjunior@alunos.utfpr.edu.br,778154599,included,1
+2026-11-29T01:21:23.099Z,1720060,valterjunior@alunos.utfpr.edu.br,778154458,note-30525445,1
+2026-11-29T01:21:27.096Z,1720060,valterjunior@alunos.utfpr.edu.br,778154458,"""dissertação""",1
+2026-11-29T01:21:27.104Z,1720060,valterjunior@alunos.utfpr.edu.br,778154458,"""regional""",1
+2026-11-29T01:21:28.467Z,1720060,valterjunior@alunos.utfpr.edu.br,778154458,included,1
+2026-11-29T01:22:15.734Z,1720060,valterjunior@alunos.utfpr.edu.br,778154597,note-30525470,1
+2026-11-29T01:22:19.720Z,1720060,valterjunior@alunos.utfpr.edu.br,778154597,"""GOLD""",1
+2026-11-29T01:22:19.731Z,1720060,valterjunior@alunos.utfpr.edu.br,778154597,"""dissertação""",1
+2026-11-29T01:22:19.740Z,1720060,valterjunior@alunos.utfpr.edu.br,778154597,"""regional""",1
+2026-11-29T01:22:20.853Z,1720060,valterjunior@alunos.utfpr.edu.br,778154597,included,1
+2026-11-29T01:23:20.164Z,1720060,valterjunior@alunos.utfpr.edu.br,778154252,note-30525501,1
+2026-11-29T01:23:37.451Z,1720060,valterjunior@alunos.utfpr.edu.br,778154252,"""GOLD""",1
+2026-11-29T01:23:39.008Z,1720060,valterjunior@alunos.utfpr.edu.br,778154252,included,1
+2026-11-29T01:24:15.539Z,1720060,valterjunior@alunos.utfpr.edu.br,778154580,note-30525530,1
+2026-11-29T01:24:19.046Z,1720060,valterjunior@alunos.utfpr.edu.br,778154580,"""regional""",1
+2026-11-29T01:24:19.053Z,1720060,valterjunior@alunos.utfpr.edu.br,778154580,"""dissertação""",1
+2026-11-29T01:24:20.398Z,1720060,valterjunior@alunos.utfpr.edu.br,778154580,included,1
+2026-11-29T01:24:57.011Z,1720060,valterjunior@alunos.utfpr.edu.br,778154488,note-30525542,1
+2026-11-29T01:24:58.100Z,1720060,valterjunior@alunos.utfpr.edu.br,778154488,included,1
+2026-11-29T01:25:36.336Z,1720060,valterjunior@alunos.utfpr.edu.br,778154395,note-30525551,1
+2026-11-29T01:25:37.151Z,1720060,valterjunior@alunos.utfpr.edu.br,778154395,included,1
+2026-11-29T01:26:00.591Z,1720060,valterjunior@alunos.utfpr.edu.br,778154591,note-30525565,1
+2026-11-29T01:26:01.676Z,1720060,valterjunior@alunos.utfpr.edu.br,778154591,included,1
+2026-11-29T01:26:23.612Z,1720060,valterjunior@alunos.utfpr.edu.br,778154361,note-30525577,1
+2026-11-29T01:26:27.174Z,1720060,valterjunior@alunos.utfpr.edu.br,778154361,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T01:26:27.182Z,1720060,valterjunior@alunos.utfpr.edu.br,778154361,included,-1
+2026-11-29T01:26:50.701Z,1720060,valterjunior@alunos.utfpr.edu.br,778154617,note-30525595,1
+2026-11-29T01:27:00.292Z,1720060,valterjunior@alunos.utfpr.edu.br,778154617,"""regional""",1
+2026-11-29T01:27:00.300Z,1720060,valterjunior@alunos.utfpr.edu.br,778154617,"""dissertação""",1
+2026-11-29T01:27:01.980Z,1720060,valterjunior@alunos.utfpr.edu.br,778154617,included,1
+2026-11-29T01:27:34.859Z,1720060,valterjunior@alunos.utfpr.edu.br,778154264,note-30525622,1
+2026-11-29T01:27:37.406Z,1720060,valterjunior@alunos.utfpr.edu.br,778154264,"""dissertação""",1
+2026-11-29T01:27:38.489Z,1720060,valterjunior@alunos.utfpr.edu.br,778154264,included,1
+2026-11-29T01:28:01.434Z,1720060,valterjunior@alunos.utfpr.edu.br,778154465,note-30525638,1
+2026-11-29T01:28:02.146Z,1720060,valterjunior@alunos.utfpr.edu.br,778154465,included,1
+2026-11-29T01:28:24.270Z,1720060,valterjunior@alunos.utfpr.edu.br,778154589,note-30525654,1
+2026-11-29T01:28:27.912Z,1720060,valterjunior@alunos.utfpr.edu.br,778154589,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T01:28:27.921Z,1720060,valterjunior@alunos.utfpr.edu.br,778154589,included,-1
+2026-11-29T01:28:57.512Z,1720060,valterjunior@alunos.utfpr.edu.br,778154603,note-30525669,1
+2026-11-29T01:28:58.466Z,1720060,valterjunior@alunos.utfpr.edu.br,778154603,included,1
+2026-11-29T01:29:30.982Z,1720060,valterjunior@alunos.utfpr.edu.br,778154517,note-30525688,1
+2026-11-29T01:29:35.152Z,1720060,valterjunior@alunos.utfpr.edu.br,778154517,included,1
+2026-11-29T01:29:58.210Z,1720060,valterjunior@alunos.utfpr.edu.br,778154464,note-30525697,1
+2026-11-29T01:29:59.079Z,1720060,valterjunior@alunos.utfpr.edu.br,778154464,included,1
+2026-11-29T01:30:29.050Z,1720060,valterjunior@alunos.utfpr.edu.br,778154427,note-30525706,1
+2026-11-29T01:30:32.183Z,1720060,valterjunior@alunos.utfpr.edu.br,778154427,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T01:30:32.191Z,1720060,valterjunior@alunos.utfpr.edu.br,778154427,included,-1
+2026-11-29T01:30:53.594Z,1720060,valterjunior@alunos.utfpr.edu.br,778154520,note-30525715,1
+2026-11-29T01:31:38.828Z,1720060,valterjunior@alunos.utfpr.edu.br,778154520,note-30525741,1
+2026-11-29T01:31:39.694Z,1720060,valterjunior@alunos.utfpr.edu.br,778154520,included,1
+2026-11-29T01:32:19.982Z,1720060,valterjunior@alunos.utfpr.edu.br,778154545,note-30525762,1
+2026-11-29T01:32:20.435Z,1720060,valterjunior@alunos.utfpr.edu.br,778154545,included,1
+2026-11-29T01:33:52.565Z,1720060,valterjunior@alunos.utfpr.edu.br,778154438,note-30525795,1
+2026-11-29T01:33:53.566Z,1720060,valterjunior@alunos.utfpr.edu.br,778154438,included,0
+2026-11-29T01:34:54.600Z,1720060,valterjunior@alunos.utfpr.edu.br,778154342,note-30525815,1
+2026-11-29T01:34:59.143Z,1720060,valterjunior@alunos.utfpr.edu.br,778154342,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T01:34:59.152Z,1720060,valterjunior@alunos.utfpr.edu.br,778154342,included,-1
+2026-11-29T01:35:30.166Z,1720060,valterjunior@alunos.utfpr.edu.br,778154283,note-30525827,1
+2026-11-29T01:35:31.073Z,1720060,valterjunior@alunos.utfpr.edu.br,778154283,included,1
+2026-11-29T01:35:52.378Z,1720060,valterjunior@alunos.utfpr.edu.br,778154521,note-30525837,1
+2026-11-29T01:35:59.606Z,1720060,valterjunior@alunos.utfpr.edu.br,778154521,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-29T01:35:59.614Z,1720060,valterjunior@alunos.utfpr.edu.br,778154521,included,-1
+2026-11-29T01:36:23.836Z,1720060,valterjunior@alunos.utfpr.edu.br,778154582,note-30525845,1
+2026-11-29T01:36:24.957Z,1720060,valterjunior@alunos.utfpr.edu.br,778154582,included,1
+2026-11-29T01:36:45.965Z,1720060,valterjunior@alunos.utfpr.edu.br,778154388,note-30525856,1
+2026-11-29T01:36:47.405Z,1720060,valterjunior@alunos.utfpr.edu.br,778154388,included,1
+2026-11-29T01:37:22.773Z,1720060,valterjunior@alunos.utfpr.edu.br,778154507,note-30525870,1
+2026-11-29T01:37:29.567Z,1720060,valterjunior@alunos.utfpr.edu.br,778154507,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T01:37:29.577Z,1720060,valterjunior@alunos.utfpr.edu.br,778154507,included,-1
+2026-11-29T01:37:57.925Z,1720060,valterjunior@alunos.utfpr.edu.br,778154380,note-30525889,1
+2026-11-29T01:37:58.779Z,1720060,valterjunior@alunos.utfpr.edu.br,778154380,included,1
+2026-11-29T01:38:30.665Z,1720060,valterjunior@alunos.utfpr.edu.br,778154474,note-30525896,1
+2026-11-29T01:38:31.547Z,1720060,valterjunior@alunos.utfpr.edu.br,778154474,included,0
+2026-11-29T01:38:57.262Z,1720060,valterjunior@alunos.utfpr.edu.br,778154406,note-30525903,1
+2026-11-29T01:38:58.286Z,1720060,valterjunior@alunos.utfpr.edu.br,778154406,included,0
+2026-11-29T01:39:21.539Z,1720060,valterjunior@alunos.utfpr.edu.br,778154572,note-30525907,1
+2026-11-29T01:39:22.438Z,1720060,valterjunior@alunos.utfpr.edu.br,778154572,included,1
+2026-11-29T01:39:58.553Z,1720060,valterjunior@alunos.utfpr.edu.br,778154374,note-30525917,1
+2026-11-29T01:40:01.714Z,1720060,valterjunior@alunos.utfpr.edu.br,778154374,"""GOLD""",1
+2026-11-29T01:40:02.896Z,1720060,valterjunior@alunos.utfpr.edu.br,778154374,included,1
+2026-11-29T01:40:25.762Z,1720060,valterjunior@alunos.utfpr.edu.br,778154460,note-30525928,1
+2026-11-29T01:40:30.581Z,1720060,valterjunior@alunos.utfpr.edu.br,778154460,included,1
+2026-11-29T01:40:52.308Z,1720060,valterjunior@alunos.utfpr.edu.br,778154585,note-30525937,1
+2026-11-29T01:41:01.885Z,1720060,valterjunior@alunos.utfpr.edu.br,778154585,included,1
+2026-11-29T01:41:26.538Z,1720060,valterjunior@alunos.utfpr.edu.br,778154549,note-30525950,1
+2026-11-29T01:41:33.683Z,1720060,valterjunior@alunos.utfpr.edu.br,778154549,"""dissertação""",1
+2026-11-29T01:41:33.692Z,1720060,valterjunior@alunos.utfpr.edu.br,778154549,"""regional""",1
+2026-11-29T01:41:34.710Z,1720060,valterjunior@alunos.utfpr.edu.br,778154549,included,1
+2026-11-29T01:41:56.869Z,1720060,valterjunior@alunos.utfpr.edu.br,778154532,note-30525960,1
+2026-11-29T01:42:01.335Z,1720060,valterjunior@alunos.utfpr.edu.br,778154532,"""__EXR__E3 no model or metric (opinion or policy only)""",1
+2026-11-29T01:42:01.344Z,1720060,valterjunior@alunos.utfpr.edu.br,778154532,included,-1
+2026-11-29T01:42:27.986Z,1720060,valterjunior@alunos.utfpr.edu.br,778154497,note-30525973,1
+2026-11-29T01:42:29.503Z,1720060,valterjunior@alunos.utfpr.edu.br,778154497,included,1
+2026-11-29T01:42:49.972Z,1720060,valterjunior@alunos.utfpr.edu.br,778154641,note-30525986,1
+2026-11-29T01:42:50.832Z,1720060,valterjunior@alunos.utfpr.edu.br,778154641,included,1
+2026-11-29T01:43:15.904Z,1720060,valterjunior@alunos.utfpr.edu.br,778154548,note-30525997,1
+2026-11-29T01:43:19.327Z,1720060,valterjunior@alunos.utfpr.edu.br,778154548,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-29T01:43:19.334Z,1720060,valterjunior@alunos.utfpr.edu.br,778154548,included,-1
+2026-11-29T01:43:42.465Z,1720060,valterjunior@alunos.utfpr.edu.br,778154518,note-30526008,1
+2026-11-29T01:43:45.700Z,1720060,valterjunior@alunos.utfpr.edu.br,778154518,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-29T01:43:45.706Z,1720060,valterjunior@alunos.utfpr.edu.br,778154518,included,-1
+2026-11-29T01:44:10.134Z,1720060,valterjunior@alunos.utfpr.edu.br,778154455,note-30526019,1
+2026-11-29T01:44:17.758Z,1720060,valterjunior@alunos.utfpr.edu.br,778154455,"""dissertação""",1
+2026-11-29T01:44:27.722Z,1720060,valterjunior@alunos.utfpr.edu.br,778154455,included,1
+2026-11-29T01:44:54.245Z,1720060,valterjunior@alunos.utfpr.edu.br,778154493,note-30526030,1
+2026-11-29T01:45:00.953Z,1720060,valterjunior@alunos.utfpr.edu.br,778154493,"""dissertação""",1
+2026-11-29T01:45:00.961Z,1720060,valterjunior@alunos.utfpr.edu.br,778154493,"""regional""",1
+2026-11-29T01:45:07.616Z,1720060,valterjunior@alunos.utfpr.edu.br,778154493,included,1
+2026-11-29T01:45:28.620Z,1720060,valterjunior@alunos.utfpr.edu.br,778154546,note-30526037,1
+2026-11-29T01:45:38.314Z,1720060,valterjunior@alunos.utfpr.edu.br,778154546,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T01:45:38.364Z,1720060,valterjunior@alunos.utfpr.edu.br,778154546,included,-1
+2026-11-29T01:46:31.932Z,1720060,valterjunior@alunos.utfpr.edu.br,778154609,note-30526055,1
+2026-11-29T01:46:40.555Z,1720060,valterjunior@alunos.utfpr.edu.br,778154609,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T01:46:40.564Z,1720060,valterjunior@alunos.utfpr.edu.br,778154609,included,-1
+2026-11-29T01:47:10.122Z,1720060,valterjunior@alunos.utfpr.edu.br,778154424,note-30526063,1
+2026-11-29T01:47:12.332Z,1720060,valterjunior@alunos.utfpr.edu.br,778154424,included,1
+2026-11-29T01:47:37.151Z,1720060,valterjunior@alunos.utfpr.edu.br,778154478,note-30526076,1
+2026-11-29T01:47:45.518Z,1720060,valterjunior@alunos.utfpr.edu.br,778154478,"""regional""",1
+2026-11-29T01:47:45.525Z,1720060,valterjunior@alunos.utfpr.edu.br,778154478,"""dissertação""",1
+2026-11-29T01:47:46.923Z,1720060,valterjunior@alunos.utfpr.edu.br,778154478,included,1
+2026-11-29T01:48:32.947Z,1720060,valterjunior@alunos.utfpr.edu.br,778154433,note-30526089,1
+2026-11-29T01:48:37.828Z,1720060,valterjunior@alunos.utfpr.edu.br,778154433,included,1
+2026-11-29T01:49:06.629Z,1720060,valterjunior@alunos.utfpr.edu.br,778154414,note-30526102,1
+2026-11-29T01:49:11.936Z,1720060,valterjunior@alunos.utfpr.edu.br,778154414,included,1
+2026-11-29T01:50:39.892Z,1720060,valterjunior@alunos.utfpr.edu.br,778154385,note-30526130,1
+2026-11-29T01:50:40.112Z,1720060,valterjunior@alunos.utfpr.edu.br,778154385,included,1
+2026-11-29T01:50:59.441Z,1720060,valterjunior@alunos.utfpr.edu.br,778154385,"""dissertação""",1
+2026-11-29T12:29:23.433Z,1720060,valterjunior@alunos.utfpr.edu.br,778154247,note-30537345,1
+2026-11-29T12:29:24.837Z,1720060,valterjunior@alunos.utfpr.edu.br,778154247,included,1
+2026-11-29T12:29:51.662Z,1720060,valterjunior@alunos.utfpr.edu.br,778154321,note-30537359,1
+2026-11-29T12:29:52.864Z,1720060,valterjunior@alunos.utfpr.edu.br,778154321,included,1
+2026-11-29T12:30:12.216Z,1720060,valterjunior@alunos.utfpr.edu.br,778154557,note-30537371,1
+2026-11-29T12:30:13.339Z,1720060,valterjunior@alunos.utfpr.edu.br,778154557,included,1
+2026-11-29T12:30:41.204Z,1720060,valterjunior@alunos.utfpr.edu.br,778154255,note-30537385,1
+2026-11-29T12:30:42.327Z,1720060,valterjunior@alunos.utfpr.edu.br,778154255,included,1
+2026-11-29T12:31:04.993Z,1720060,valterjunior@alunos.utfpr.edu.br,778154271,note-30537399,1
+2026-11-29T12:31:13.465Z,1720060,valterjunior@alunos.utfpr.edu.br,778154271,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T12:31:13.509Z,1720060,valterjunior@alunos.utfpr.edu.br,778154271,included,-1
+2026-11-29T12:31:36.110Z,1720060,valterjunior@alunos.utfpr.edu.br,778154318,note-30537414,1
+2026-11-29T12:31:37.421Z,1720060,valterjunior@alunos.utfpr.edu.br,778154318,included,1
+2026-11-29T12:32:15.518Z,1720060,valterjunior@alunos.utfpr.edu.br,778154222,note-30537425,1
+2026-11-29T12:32:16.425Z,1720060,valterjunior@alunos.utfpr.edu.br,778154222,included,1
+2026-11-29T12:32:42.473Z,1720060,valterjunior@alunos.utfpr.edu.br,778154275,note-30537440,1
+2026-11-29T12:32:43.170Z,1720060,valterjunior@alunos.utfpr.edu.br,778154275,included,1
+2026-11-29T12:33:21.238Z,1720060,valterjunior@alunos.utfpr.edu.br,778154369,note-30537459,1
+2026-11-29T12:33:25.155Z,1720060,valterjunior@alunos.utfpr.edu.br,778154369,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T12:33:25.162Z,1720060,valterjunior@alunos.utfpr.edu.br,778154369,included,-1
+2026-11-29T12:34:07.336Z,1720060,valterjunior@alunos.utfpr.edu.br,778154638,note-30537488,1
+2026-11-29T12:34:08.341Z,1720060,valterjunior@alunos.utfpr.edu.br,778154638,included,1
+2026-11-29T12:34:30.652Z,1720060,valterjunior@alunos.utfpr.edu.br,778154467,note-30537502,1
+2026-11-29T12:34:31.423Z,1720060,valterjunior@alunos.utfpr.edu.br,778154467,included,1
+2026-11-29T12:35:04.354Z,1720060,valterjunior@alunos.utfpr.edu.br,778154293,note-30537520,1
+2026-11-29T12:35:05.454Z,1720060,valterjunior@alunos.utfpr.edu.br,778154293,included,0
+2026-11-29T12:35:26.412Z,1720060,valterjunior@alunos.utfpr.edu.br,778154259,note-30537527,1
+2026-11-29T12:35:33.092Z,1720060,valterjunior@alunos.utfpr.edu.br,778154259,included,1
+2026-11-29T12:35:56.861Z,1720060,valterjunior@alunos.utfpr.edu.br,778154333,note-30537540,1
+2026-11-29T12:35:59.937Z,1720060,valterjunior@alunos.utfpr.edu.br,778154333,"""dissertação""",1
+2026-11-29T12:35:59.945Z,1720060,valterjunior@alunos.utfpr.edu.br,778154333,"""regional""",1
+2026-11-29T12:36:00.905Z,1720060,valterjunior@alunos.utfpr.edu.br,778154333,included,1
+2026-11-29T12:36:27.407Z,1720060,valterjunior@alunos.utfpr.edu.br,778154272,included,1
+2026-11-29T12:36:34.116Z,1720060,valterjunior@alunos.utfpr.edu.br,778154272,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-29T12:36:34.124Z,1720060,valterjunior@alunos.utfpr.edu.br,778154272,included,-1
+2026-11-29T12:36:39.631Z,1720060,valterjunior@alunos.utfpr.edu.br,778154272,note-30537563,1
+2026-11-29T12:37:08.672Z,1720060,valterjunior@alunos.utfpr.edu.br,778154256,note-30537573,1
+2026-11-29T12:37:09.395Z,1720060,valterjunior@alunos.utfpr.edu.br,778154256,included,1
+2026-11-29T13:39:04.191Z,1720081,lucasrennanh@gmail.com,778154553,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T13:39:04.215Z,1720081,lucasrennanh@gmail.com,778154553,included,-1
+2026-11-29T13:39:04.224Z,1720081,lucasrennanh@gmail.com,778154553,"""__EXR__E1 other mode or infrastructure""",deleted
+2026-11-29T13:39:21.589Z,1720081,lucasrennanh@gmail.com,778154570,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T13:39:21.605Z,1720081,lucasrennanh@gmail.com,778154570,included,-1
+2026-11-29T13:39:21.615Z,1720081,lucasrennanh@gmail.com,778154570,"""__EXR__E1 other mode or infrastructure""",deleted
+2026-11-29T13:39:35.025Z,1720081,lucasrennanh@gmail.com,778154399,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T13:39:35.036Z,1720081,lucasrennanh@gmail.com,778154399,included,-1
+2026-11-29T13:39:35.051Z,1720081,lucasrennanh@gmail.com,778154399,"""__EXR__E1 other mode or infrastructure""",deleted
+2026-11-29T13:40:29.187Z,1720081,lucasrennanh@gmail.com,778154378,"""__EXR__E1 other mode or infrastructure""",deleted
+2026-11-29T13:40:31.450Z,1720081,lucasrennanh@gmail.com,778154378,included,1
+2026-11-29T13:44:14.963Z,1720081,lucasrennanh@gmail.com,778154270,included,1
+2026-11-29T13:44:34.936Z,1720081,lucasrennanh@gmail.com,778154608,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T13:44:34.946Z,1720081,lucasrennanh@gmail.com,778154608,included,-1
+2026-11-29T13:44:59.104Z,1720081,lucasrennanh@gmail.com,778154625,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T13:44:59.116Z,1720081,lucasrennanh@gmail.com,778154625,included,-1
+2026-11-29T13:45:23.561Z,1720081,lucasrennanh@gmail.com,778154241,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T13:45:23.570Z,1720081,lucasrennanh@gmail.com,778154241,included,-1
+2026-11-29T13:45:45.485Z,1720081,lucasrennanh@gmail.com,778154528,included,1
+2026-11-29T13:46:03.710Z,1720081,lucasrennanh@gmail.com,778154418,included,1
+2026-11-29T13:55:40.435Z,1720081,lucasrennanh@gmail.com,778154579,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T13:55:40.478Z,1720081,lucasrennanh@gmail.com,778154579,included,-1
+2026-11-29T13:56:06.979Z,1720081,lucasrennanh@gmail.com,778154234,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T13:56:06.991Z,1720081,lucasrennanh@gmail.com,778154234,included,-1
+2026-11-29T13:56:25.948Z,1720081,lucasrennanh@gmail.com,778154278,included,1
+2026-11-29T13:56:51.588Z,1720081,lucasrennanh@gmail.com,778154481,included,1
+2026-11-29T13:57:12.495Z,1720081,lucasrennanh@gmail.com,778154284,included,1
+2026-11-29T13:57:37.365Z,1720081,lucasrennanh@gmail.com,778154573,included,1
+2026-11-29T13:58:34.847Z,1720081,lucasrennanh@gmail.com,778154244,included,1
+2026-11-29T13:59:00.928Z,1720081,lucasrennanh@gmail.com,778154334,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T13:59:00.935Z,1720081,lucasrennanh@gmail.com,778154334,included,-1
+2026-11-29T13:59:21.515Z,1720081,lucasrennanh@gmail.com,778154265,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T13:59:21.526Z,1720081,lucasrennanh@gmail.com,778154265,included,-1
+2026-11-29T13:59:42.842Z,1720081,lucasrennanh@gmail.com,778154405,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T13:59:42.854Z,1720081,lucasrennanh@gmail.com,778154405,included,-1
+2026-11-29T14:00:02.807Z,1720081,lucasrennanh@gmail.com,778154320,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:00:02.818Z,1720081,lucasrennanh@gmail.com,778154320,included,-1
+2026-11-29T14:00:33.314Z,1720081,lucasrennanh@gmail.com,778154367,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:00:33.387Z,1720081,lucasrennanh@gmail.com,778154367,included,-1
+2026-11-29T14:01:00.652Z,1720081,lucasrennanh@gmail.com,778154350,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:01:00.663Z,1720081,lucasrennanh@gmail.com,778154350,included,-1
+2026-11-29T14:01:24.524Z,1720081,lucasrennanh@gmail.com,778154627,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:01:24.534Z,1720081,lucasrennanh@gmail.com,778154627,included,-1
+2026-11-29T14:01:57.578Z,1720081,lucasrennanh@gmail.com,778154297,included,1
+2026-11-29T14:02:20.742Z,1720081,lucasrennanh@gmail.com,778154527,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:02:20.752Z,1720081,lucasrennanh@gmail.com,778154527,included,-1
+2026-11-29T14:04:56.869Z,1720081,lucasrennanh@gmail.com,778154356,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:04:56.879Z,1720081,lucasrennanh@gmail.com,778154356,included,-1
+2026-11-29T14:05:19.960Z,1720081,lucasrennanh@gmail.com,778154186,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:05:19.971Z,1720081,lucasrennanh@gmail.com,778154186,included,-1
+2026-11-29T14:06:30.875Z,1720081,lucasrennanh@gmail.com,778154292,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-29T14:06:30.885Z,1720081,lucasrennanh@gmail.com,778154292,included,-1
+2026-11-29T14:08:48.312Z,1720081,lucasrennanh@gmail.com,778154260,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T14:08:48.319Z,1720081,lucasrennanh@gmail.com,778154260,included,-1
+2026-11-29T14:09:08.069Z,1720081,lucasrennanh@gmail.com,778154595,included,1
+2026-11-29T14:09:29.052Z,1720081,lucasrennanh@gmail.com,778154448,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:09:29.065Z,1720081,lucasrennanh@gmail.com,778154448,included,-1
+2026-11-29T14:09:52.810Z,1720081,lucasrennanh@gmail.com,778154538,included,1
+2026-11-29T14:10:21.778Z,1720081,lucasrennanh@gmail.com,778154326,included,1
+2026-11-29T14:10:45.951Z,1720081,lucasrennanh@gmail.com,778154195,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T14:10:45.961Z,1720081,lucasrennanh@gmail.com,778154195,included,-1
+2026-11-29T14:11:13.904Z,1720081,lucasrennanh@gmail.com,778154568,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:11:13.911Z,1720081,lucasrennanh@gmail.com,778154568,included,-1
+2026-11-29T14:11:41.279Z,1720081,lucasrennanh@gmail.com,778154309,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-29T14:11:41.293Z,1720081,lucasrennanh@gmail.com,778154309,included,-1
+2026-11-29T14:12:47.766Z,1720081,lucasrennanh@gmail.com,778154620,included,1
+2026-11-29T14:14:02.295Z,1720081,lucasrennanh@gmail.com,778154331,included,1
+2026-11-29T14:14:35.418Z,1720081,lucasrennanh@gmail.com,778154526,included,-1
+2026-11-29T14:14:39.429Z,1720081,lucasrennanh@gmail.com,778154526,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:14:39.439Z,1720081,lucasrennanh@gmail.com,778154526,included,-1
+2026-11-29T14:15:12.662Z,1720081,lucasrennanh@gmail.com,778154322,included,1
+2026-11-29T14:15:32.222Z,1720081,lucasrennanh@gmail.com,778154445,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:15:32.316Z,1720081,lucasrennanh@gmail.com,778154445,included,-1
+2026-11-29T14:16:47.322Z,1720081,lucasrennanh@gmail.com,778154289,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:16:47.364Z,1720081,lucasrennanh@gmail.com,778154289,included,-1
+2026-11-29T14:17:30.949Z,1720081,lucasrennanh@gmail.com,778154189,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T14:17:30.958Z,1720081,lucasrennanh@gmail.com,778154189,included,-1
+2026-11-29T14:17:51.227Z,1720081,lucasrennanh@gmail.com,778154197,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:17:51.237Z,1720081,lucasrennanh@gmail.com,778154197,included,-1
+2026-11-29T14:18:36.838Z,1720081,lucasrennanh@gmail.com,778154201,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T14:18:36.848Z,1720081,lucasrennanh@gmail.com,778154201,included,-1
+2026-11-29T14:19:09.724Z,1720081,lucasrennanh@gmail.com,778154566,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T14:19:09.735Z,1720081,lucasrennanh@gmail.com,778154566,included,-1
+2026-11-29T14:19:42.330Z,1720081,lucasrennanh@gmail.com,778154386,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T14:19:42.341Z,1720081,lucasrennanh@gmail.com,778154386,included,-1
+2026-11-29T14:20:05.878Z,1720081,lucasrennanh@gmail.com,778154503,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:20:05.886Z,1720081,lucasrennanh@gmail.com,778154503,included,-1
+2026-11-29T14:20:38.643Z,1720081,lucasrennanh@gmail.com,778154377,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:20:38.651Z,1720081,lucasrennanh@gmail.com,778154377,included,-1
+2026-11-29T14:21:19.325Z,1720081,lucasrennanh@gmail.com,778154344,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:21:19.361Z,1720081,lucasrennanh@gmail.com,778154344,included,-1
+2026-11-29T14:22:10.425Z,1720081,lucasrennanh@gmail.com,778154285,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:22:10.436Z,1720081,lucasrennanh@gmail.com,778154285,included,-1
+2026-11-29T14:22:31.616Z,1720081,lucasrennanh@gmail.com,778154305,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:22:31.663Z,1720081,lucasrennanh@gmail.com,778154305,included,-1
+2026-11-29T14:22:56.596Z,1720081,lucasrennanh@gmail.com,778154375,included,1
+2026-11-29T14:23:39.996Z,1720081,lucasrennanh@gmail.com,778154281,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:23:40.006Z,1720081,lucasrennanh@gmail.com,778154281,included,-1
+2026-11-29T14:24:37.787Z,1720081,lucasrennanh@gmail.com,778154301,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:24:37.798Z,1720081,lucasrennanh@gmail.com,778154301,included,-1
+2026-11-29T14:24:56.933Z,1720081,lucasrennanh@gmail.com,778154236,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-29T14:24:56.944Z,1720081,lucasrennanh@gmail.com,778154236,included,-1
+2026-11-29T14:25:19.372Z,1720081,lucasrennanh@gmail.com,778154250,included,1
+2026-11-29T14:25:36.674Z,1720081,lucasrennanh@gmail.com,778154242,included,1
+2026-11-29T14:26:00.810Z,1720081,lucasrennanh@gmail.com,778154543,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T14:26:00.823Z,1720081,lucasrennanh@gmail.com,778154543,included,-1
+2026-11-29T14:26:28.348Z,1720081,lucasrennanh@gmail.com,778154513,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T14:26:28.358Z,1720081,lucasrennanh@gmail.com,778154513,included,-1
+2026-11-29T14:26:51.907Z,1720081,lucasrennanh@gmail.com,778154373,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T14:26:51.915Z,1720081,lucasrennanh@gmail.com,778154373,included,-1
+2026-11-29T14:27:23.738Z,1720081,lucasrennanh@gmail.com,778154365,included,1
+2026-11-29T14:28:05.766Z,1720081,lucasrennanh@gmail.com,778154575,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T14:28:05.860Z,1720081,lucasrennanh@gmail.com,778154575,included,-1
+2026-11-29T14:28:32.655Z,1720081,lucasrennanh@gmail.com,778154249,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:28:32.663Z,1720081,lucasrennanh@gmail.com,778154249,included,-1
+2026-11-29T14:28:57.636Z,1720081,lucasrennanh@gmail.com,778154294,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T14:28:57.644Z,1720081,lucasrennanh@gmail.com,778154294,included,-1
+2026-11-29T14:29:30.061Z,1720081,lucasrennanh@gmail.com,778154273,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T14:29:30.070Z,1720081,lucasrennanh@gmail.com,778154273,included,-1
+2026-11-29T14:29:52.958Z,1720081,lucasrennanh@gmail.com,778154302,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:29:52.969Z,1720081,lucasrennanh@gmail.com,778154302,included,-1
+2026-11-29T14:30:20.928Z,1720081,lucasrennanh@gmail.com,778154444,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:30:20.938Z,1720081,lucasrennanh@gmail.com,778154444,included,-1
+2026-11-29T14:30:39.643Z,1720081,lucasrennanh@gmail.com,778154296,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:30:39.651Z,1720081,lucasrennanh@gmail.com,778154296,included,-1
+2026-11-29T14:30:58.986Z,1720081,lucasrennanh@gmail.com,778154371,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:30:58.995Z,1720081,lucasrennanh@gmail.com,778154371,included,-1
+2026-11-29T14:31:32.569Z,1720081,lucasrennanh@gmail.com,778154562,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:31:32.578Z,1720081,lucasrennanh@gmail.com,778154562,included,-1
+2026-11-29T14:31:52.726Z,1720081,lucasrennanh@gmail.com,778154505,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T14:31:52.734Z,1720081,lucasrennanh@gmail.com,778154505,included,-1
+2026-11-29T14:32:21.227Z,1720081,lucasrennanh@gmail.com,778154216,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T14:32:21.243Z,1720081,lucasrennanh@gmail.com,778154216,included,-1
+2026-11-29T14:32:45.812Z,1720081,lucasrennanh@gmail.com,778154238,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T14:32:45.819Z,1720081,lucasrennanh@gmail.com,778154238,included,-1
+2026-11-29T14:33:06.584Z,1720081,lucasrennanh@gmail.com,778154223,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T14:33:06.617Z,1720081,lucasrennanh@gmail.com,778154223,included,-1
+2026-11-29T14:33:31.376Z,1720081,lucasrennanh@gmail.com,778154253,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T14:33:31.386Z,1720081,lucasrennanh@gmail.com,778154253,included,-1
+2026-11-29T14:33:56.064Z,1720081,lucasrennanh@gmail.com,778154233,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T14:33:56.168Z,1720081,lucasrennanh@gmail.com,778154233,included,-1
+2026-11-29T14:34:23.366Z,1720081,lucasrennanh@gmail.com,778154328,included,1
+2026-11-29T14:34:59.015Z,1720081,lucasrennanh@gmail.com,778154198,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T14:34:59.025Z,1720081,lucasrennanh@gmail.com,778154198,included,-1
+2026-11-29T14:35:35.040Z,1720081,lucasrennanh@gmail.com,778154338,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T14:35:35.049Z,1720081,lucasrennanh@gmail.com,778154338,included,-1
+2026-11-29T16:06:53.693Z,1720060,valterjunior@alunos.utfpr.edu.br,778154584,"""__EXR__E7 retracted article""",1
+2026-11-29T16:06:53.764Z,1720060,valterjunior@alunos.utfpr.edu.br,778154584,included,-1
+2026-11-29T16:08:52.429Z,1720060,valterjunior@alunos.utfpr.edu.br,778154584,note-30546580,1
+2026-11-29T16:18:22.446Z,1720060,valterjunior@alunos.utfpr.edu.br,778154263,"""GOLD""",1
+2026-11-29T16:18:47.242Z,1720060,valterjunior@alunos.utfpr.edu.br,778154263,"""GOLD""",deleted
+2026-11-29T16:19:12.017Z,1720060,valterjunior@alunos.utfpr.edu.br,778154337,"""GOLD""",1
+2026-11-29T16:26:17.540Z,1720060,valterjunior@alunos.utfpr.edu.br,778154212,"""GOLD""",1
+2026-11-29T16:26:23.909Z,1720081,lucasrennanh@gmail.com,778154453,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:26:27.623Z,1720081,lucasrennanh@gmail.com,778154453,included,1
+2026-11-29T16:30:58.368Z,1720081,lucasrennanh@gmail.com,778154212,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:31:02.242Z,1720081,lucasrennanh@gmail.com,778154212,included,1
+2026-11-29T16:40:37.737Z,1720081,lucasrennanh@gmail.com,778154633,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:40:37.751Z,1720081,lucasrennanh@gmail.com,778154633,included,-1
+2026-11-29T16:40:37.763Z,1720081,lucasrennanh@gmail.com,778154633,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:43:00.915Z,1720081,lucasrennanh@gmail.com,778154219,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:43:00.962Z,1720081,lucasrennanh@gmail.com,778154219,included,-1
+2026-11-29T16:43:00.972Z,1720081,lucasrennanh@gmail.com,778154219,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:43:19.653Z,1720081,lucasrennanh@gmail.com,778154354,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:43:19.663Z,1720081,lucasrennanh@gmail.com,778154354,included,-1
+2026-11-29T16:43:19.675Z,1720081,lucasrennanh@gmail.com,778154354,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:43:29.240Z,1720081,lucasrennanh@gmail.com,778154257,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:43:29.248Z,1720081,lucasrennanh@gmail.com,778154257,included,-1
+2026-11-29T16:43:29.258Z,1720081,lucasrennanh@gmail.com,778154257,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:43:45.059Z,1720081,lucasrennanh@gmail.com,778154214,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:43:45.070Z,1720081,lucasrennanh@gmail.com,778154214,included,-1
+2026-11-29T16:43:45.123Z,1720081,lucasrennanh@gmail.com,778154214,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:44:03.455Z,1720081,lucasrennanh@gmail.com,778154239,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:44:03.470Z,1720081,lucasrennanh@gmail.com,778154239,included,-1
+2026-11-29T16:44:03.481Z,1720081,lucasrennanh@gmail.com,778154239,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:44:14.790Z,1720081,lucasrennanh@gmail.com,778154261,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:44:14.808Z,1720081,lucasrennanh@gmail.com,778154261,included,-1
+2026-11-29T16:44:14.822Z,1720081,lucasrennanh@gmail.com,778154261,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:46:25.064Z,1720081,lucasrennanh@gmail.com,778154629,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:46:25.072Z,1720081,lucasrennanh@gmail.com,778154629,included,-1
+2026-11-29T16:46:25.081Z,1720081,lucasrennanh@gmail.com,778154629,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:46:33.962Z,1720081,lucasrennanh@gmail.com,778154298,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:46:33.974Z,1720081,lucasrennanh@gmail.com,778154298,included,-1
+2026-11-29T16:46:33.984Z,1720081,lucasrennanh@gmail.com,778154298,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:46:41.053Z,1720081,lucasrennanh@gmail.com,778154315,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:46:41.066Z,1720081,lucasrennanh@gmail.com,778154315,included,-1
+2026-11-29T16:46:41.080Z,1720081,lucasrennanh@gmail.com,778154315,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:46:56.611Z,1720081,lucasrennanh@gmail.com,778154314,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:46:56.620Z,1720081,lucasrennanh@gmail.com,778154314,included,-1
+2026-11-29T16:46:56.631Z,1720081,lucasrennanh@gmail.com,778154314,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:47:06.533Z,1720081,lucasrennanh@gmail.com,778154280,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:47:06.543Z,1720081,lucasrennanh@gmail.com,778154280,included,-1
+2026-11-29T16:47:06.553Z,1720081,lucasrennanh@gmail.com,778154280,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:47:14.595Z,1720081,lucasrennanh@gmail.com,778154306,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:47:14.603Z,1720081,lucasrennanh@gmail.com,778154306,included,-1
+2026-11-29T16:47:14.615Z,1720081,lucasrennanh@gmail.com,778154306,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:47:38.181Z,1720081,lucasrennanh@gmail.com,778154555,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:47:38.213Z,1720081,lucasrennanh@gmail.com,778154555,included,-1
+2026-11-29T16:47:38.226Z,1720081,lucasrennanh@gmail.com,778154555,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:48:04.401Z,1720081,lucasrennanh@gmail.com,778154530,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:48:04.411Z,1720081,lucasrennanh@gmail.com,778154530,included,-1
+2026-11-29T16:48:04.423Z,1720081,lucasrennanh@gmail.com,778154530,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:48:11.966Z,1720081,lucasrennanh@gmail.com,778154227,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:48:11.973Z,1720081,lucasrennanh@gmail.com,778154227,included,-1
+2026-11-29T16:48:11.983Z,1720081,lucasrennanh@gmail.com,778154227,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:48:20.529Z,1720081,lucasrennanh@gmail.com,778154604,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:48:20.535Z,1720081,lucasrennanh@gmail.com,778154604,included,-1
+2026-11-29T16:48:20.546Z,1720081,lucasrennanh@gmail.com,778154604,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:50:14.243Z,1720081,lucasrennanh@gmail.com,778154459,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:50:14.312Z,1720081,lucasrennanh@gmail.com,778154459,included,-1
+2026-11-29T16:50:14.365Z,1720081,lucasrennanh@gmail.com,778154459,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:50:26.220Z,1720081,lucasrennanh@gmail.com,778154323,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:50:26.228Z,1720081,lucasrennanh@gmail.com,778154323,included,-1
+2026-11-29T16:50:26.237Z,1720081,lucasrennanh@gmail.com,778154323,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:50:43.150Z,1720081,lucasrennanh@gmail.com,778154420,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:50:43.224Z,1720081,lucasrennanh@gmail.com,778154420,included,-1
+2026-11-29T16:50:43.234Z,1720081,lucasrennanh@gmail.com,778154420,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:50:50.813Z,1720081,lucasrennanh@gmail.com,778154220,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:50:50.822Z,1720081,lucasrennanh@gmail.com,778154220,included,-1
+2026-11-29T16:50:50.831Z,1720081,lucasrennanh@gmail.com,778154220,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:50:57.389Z,1720081,lucasrennanh@gmail.com,778154547,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:50:57.399Z,1720081,lucasrennanh@gmail.com,778154547,included,-1
+2026-11-29T16:50:57.410Z,1720081,lucasrennanh@gmail.com,778154547,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:51:06.672Z,1720081,lucasrennanh@gmail.com,778154463,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:51:06.681Z,1720081,lucasrennanh@gmail.com,778154463,included,-1
+2026-11-29T16:51:06.693Z,1720081,lucasrennanh@gmail.com,778154463,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:51:14.855Z,1720081,lucasrennanh@gmail.com,778154308,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:51:14.866Z,1720081,lucasrennanh@gmail.com,778154308,included,-1
+2026-11-29T16:51:14.879Z,1720081,lucasrennanh@gmail.com,778154308,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:52:46.503Z,1720081,lucasrennanh@gmail.com,778154234,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:52:46.513Z,1720081,lucasrennanh@gmail.com,778154234,included,-1
+2026-11-29T16:52:46.537Z,1720081,lucasrennanh@gmail.com,778154234,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:53:16.312Z,1720081,lucasrennanh@gmail.com,778154241,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:53:16.364Z,1720081,lucasrennanh@gmail.com,778154241,included,-1
+2026-11-29T16:53:16.377Z,1720081,lucasrennanh@gmail.com,778154241,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:57:08.787Z,1720081,lucasrennanh@gmail.com,778154320,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:57:08.798Z,1720081,lucasrennanh@gmail.com,778154320,included,-1
+2026-11-29T16:57:08.811Z,1720081,lucasrennanh@gmail.com,778154320,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:57:22.568Z,1720081,lucasrennanh@gmail.com,778154367,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:57:22.578Z,1720081,lucasrennanh@gmail.com,778154367,included,-1
+2026-11-29T16:57:22.591Z,1720081,lucasrennanh@gmail.com,778154367,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:57:36.212Z,1720081,lucasrennanh@gmail.com,778154350,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:57:36.221Z,1720081,lucasrennanh@gmail.com,778154350,included,-1
+2026-11-29T16:57:36.235Z,1720081,lucasrennanh@gmail.com,778154350,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:57:46.258Z,1720081,lucasrennanh@gmail.com,778154627,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:57:46.268Z,1720081,lucasrennanh@gmail.com,778154627,included,-1
+2026-11-29T16:57:46.278Z,1720081,lucasrennanh@gmail.com,778154627,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:57:54.740Z,1720081,lucasrennanh@gmail.com,778154527,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:57:54.747Z,1720081,lucasrennanh@gmail.com,778154527,included,-1
+2026-11-29T16:57:54.757Z,1720081,lucasrennanh@gmail.com,778154527,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:58:05.804Z,1720081,lucasrennanh@gmail.com,778154356,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:58:05.814Z,1720081,lucasrennanh@gmail.com,778154356,included,-1
+2026-11-29T16:58:05.827Z,1720081,lucasrennanh@gmail.com,778154356,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T16:58:33.901Z,1720081,lucasrennanh@gmail.com,778154448,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T16:58:33.910Z,1720081,lucasrennanh@gmail.com,778154448,included,-1
+2026-11-29T16:58:33.921Z,1720081,lucasrennanh@gmail.com,778154448,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T17:00:32.343Z,1720081,lucasrennanh@gmail.com,778154526,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T17:00:32.354Z,1720081,lucasrennanh@gmail.com,778154526,included,-1
+2026-11-29T17:00:32.370Z,1720081,lucasrennanh@gmail.com,778154526,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T17:00:44.420Z,1720081,lucasrennanh@gmail.com,778154445,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T17:00:44.427Z,1720081,lucasrennanh@gmail.com,778154445,included,-1
+2026-11-29T17:00:44.437Z,1720081,lucasrennanh@gmail.com,778154445,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T17:00:51.882Z,1720081,lucasrennanh@gmail.com,778154289,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T17:00:51.890Z,1720081,lucasrennanh@gmail.com,778154289,included,-1
+2026-11-29T17:00:51.912Z,1720081,lucasrennanh@gmail.com,778154289,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T17:00:58.641Z,1720081,lucasrennanh@gmail.com,778154197,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T17:00:58.651Z,1720081,lucasrennanh@gmail.com,778154197,included,-1
+2026-11-29T17:00:58.663Z,1720081,lucasrennanh@gmail.com,778154197,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T17:01:21.370Z,1720081,lucasrennanh@gmail.com,778154344,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T17:01:21.381Z,1720081,lucasrennanh@gmail.com,778154344,included,-1
+2026-11-29T17:01:21.391Z,1720081,lucasrennanh@gmail.com,778154344,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T17:01:37.357Z,1720081,lucasrennanh@gmail.com,778154305,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T17:01:37.365Z,1720081,lucasrennanh@gmail.com,778154305,included,-1
+2026-11-29T17:01:37.375Z,1720081,lucasrennanh@gmail.com,778154305,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T17:03:18.415Z,1720081,lucasrennanh@gmail.com,778154281,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T17:03:18.426Z,1720081,lucasrennanh@gmail.com,778154281,included,-1
+2026-11-29T17:03:18.436Z,1720081,lucasrennanh@gmail.com,778154281,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T17:03:32.113Z,1720081,lucasrennanh@gmail.com,778154249,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T17:03:32.224Z,1720081,lucasrennanh@gmail.com,778154249,included,-1
+2026-11-29T17:03:32.236Z,1720081,lucasrennanh@gmail.com,778154249,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T17:03:40.038Z,1720081,lucasrennanh@gmail.com,778154302,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T17:03:40.046Z,1720081,lucasrennanh@gmail.com,778154302,included,-1
+2026-11-29T17:03:40.058Z,1720081,lucasrennanh@gmail.com,778154302,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T17:03:53.110Z,1720081,lucasrennanh@gmail.com,778154302,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T17:03:53.120Z,1720081,lucasrennanh@gmail.com,778154302,included,-1
+2026-11-29T17:03:53.131Z,1720081,lucasrennanh@gmail.com,778154302,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T17:04:10.085Z,1720081,lucasrennanh@gmail.com,778154444,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T17:04:10.101Z,1720081,lucasrennanh@gmail.com,778154444,included,-1
+2026-11-29T17:04:10.114Z,1720081,lucasrennanh@gmail.com,778154444,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T17:04:20.799Z,1720081,lucasrennanh@gmail.com,778154296,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T17:04:20.811Z,1720081,lucasrennanh@gmail.com,778154296,included,-1
+2026-11-29T17:04:20.831Z,1720081,lucasrennanh@gmail.com,778154296,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T17:04:40.959Z,1720081,lucasrennanh@gmail.com,778154371,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T17:04:40.970Z,1720081,lucasrennanh@gmail.com,778154371,included,-1
+2026-11-29T17:04:40.980Z,1720081,lucasrennanh@gmail.com,778154371,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T17:04:48.363Z,1720081,lucasrennanh@gmail.com,778154562,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T17:04:48.464Z,1720081,lucasrennanh@gmail.com,778154562,included,-1
+2026-11-29T17:04:48.568Z,1720081,lucasrennanh@gmail.com,778154562,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T17:04:56.314Z,1720081,lucasrennanh@gmail.com,778154505,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T17:04:56.328Z,1720081,lucasrennanh@gmail.com,778154505,included,-1
+2026-11-29T17:04:56.340Z,1720081,lucasrennanh@gmail.com,778154505,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T18:25:51.621Z,1720060,valterjunior@alunos.utfpr.edu.br,778154453,"""GOLD""",1
+2026-11-29T18:33:24.468Z,1720060,valterjunior@alunos.utfpr.edu.br,778154199,"""GOLD""",1
+2026-11-29T18:34:55.453Z,1720060,valterjunior@alunos.utfpr.edu.br,778154253,"""GOLD""",1
+2026-11-29T18:38:36.110Z,1720060,valterjunior@alunos.utfpr.edu.br,778154294,"""GOLD""",1
+2026-11-29T18:49:45.194Z,1720060,valterjunior@alunos.utfpr.edu.br,778154578,included,1
+2026-11-29T18:49:54.660Z,1720060,valterjunior@alunos.utfpr.edu.br,778154435,included,1
+2026-11-29T18:50:29.074Z,1720060,valterjunior@alunos.utfpr.edu.br,778154440,included,0
+2026-11-29T18:51:49.141Z,1720060,valterjunior@alunos.utfpr.edu.br,778154210,note-30557115,1
+2026-11-29T18:51:50.253Z,1720060,valterjunior@alunos.utfpr.edu.br,778154210,included,1
+2026-11-29T18:51:54.198Z,1720060,valterjunior@alunos.utfpr.edu.br,778154199,note-30557122,1
+2026-11-29T18:51:55.354Z,1720060,valterjunior@alunos.utfpr.edu.br,778154199,included,1
+2026-11-29T18:51:59.576Z,1720060,valterjunior@alunos.utfpr.edu.br,778154319,note-30557128,1
+2026-11-29T18:52:00.373Z,1720060,valterjunior@alunos.utfpr.edu.br,778154319,included,1
+2026-11-29T18:52:13.330Z,1720060,valterjunior@alunos.utfpr.edu.br,778154218,note-30557139,1
+2026-11-29T18:52:14.245Z,1720060,valterjunior@alunos.utfpr.edu.br,778154218,included,1
+2026-11-29T18:52:27.672Z,1720060,valterjunior@alunos.utfpr.edu.br,778154419,note-30557151,1
+2026-11-29T18:52:28.568Z,1720060,valterjunior@alunos.utfpr.edu.br,778154419,included,1
+2026-11-29T18:53:37.899Z,1720060,valterjunior@alunos.utfpr.edu.br,778154277,included,1
+2026-11-29T18:53:41.968Z,1720060,valterjunior@alunos.utfpr.edu.br,778154258,included,1
+2026-11-29T18:54:55.669Z,1720060,valterjunior@alunos.utfpr.edu.br,778154568,included,1
+2026-11-29T18:57:36.169Z,1720060,valterjunior@alunos.utfpr.edu.br,778154440,included,-1
+2026-11-29T19:00:40.738Z,1720060,valterjunior@alunos.utfpr.edu.br,778154553,included,1
+2026-11-29T19:00:44.072Z,1720060,valterjunior@alunos.utfpr.edu.br,778154570,included,1
+2026-11-29T19:00:46.667Z,1720060,valterjunior@alunos.utfpr.edu.br,778154399,included,1
+2026-11-29T19:02:02.274Z,1720060,valterjunior@alunos.utfpr.edu.br,778154214,included,1
+2026-11-29T19:02:03.589Z,1720060,valterjunior@alunos.utfpr.edu.br,778154239,included,1
+2026-11-29T19:02:04.731Z,1720060,valterjunior@alunos.utfpr.edu.br,778154261,included,1
+2026-11-29T19:02:05.673Z,1720060,valterjunior@alunos.utfpr.edu.br,778154629,included,1
+2026-11-29T19:02:06.422Z,1720060,valterjunior@alunos.utfpr.edu.br,778154298,included,1
+2026-11-29T19:02:07.725Z,1720060,valterjunior@alunos.utfpr.edu.br,778154315,included,1
+2026-11-29T19:03:08.814Z,1720060,valterjunior@alunos.utfpr.edu.br,778154633,included,1
+2026-11-29T19:03:09.761Z,1720060,valterjunior@alunos.utfpr.edu.br,778154219,included,1
+2026-11-29T19:03:10.657Z,1720060,valterjunior@alunos.utfpr.edu.br,778154354,included,1
+2026-11-29T19:03:11.425Z,1720060,valterjunior@alunos.utfpr.edu.br,778154257,included,1
+2026-11-29T19:03:51.580Z,1720060,valterjunior@alunos.utfpr.edu.br,778154314,included,1
+2026-11-29T19:03:52.841Z,1720060,valterjunior@alunos.utfpr.edu.br,778154280,included,1
+2026-11-29T19:03:53.733Z,1720060,valterjunior@alunos.utfpr.edu.br,778154306,included,1
+2026-11-29T19:03:54.535Z,1720060,valterjunior@alunos.utfpr.edu.br,778154555,included,1
+2026-11-29T19:03:55.403Z,1720060,valterjunior@alunos.utfpr.edu.br,778154459,included,1
+2026-11-29T19:03:56.252Z,1720060,valterjunior@alunos.utfpr.edu.br,778154530,included,1
+2026-11-29T19:04:23.550Z,1720060,valterjunior@alunos.utfpr.edu.br,778154227,included,1
+2026-11-29T19:04:30.175Z,1720060,valterjunior@alunos.utfpr.edu.br,778154220,included,1
+2026-11-29T19:04:33.010Z,1720060,valterjunior@alunos.utfpr.edu.br,778154547,included,1
+2026-11-29T19:05:57.008Z,1720060,valterjunior@alunos.utfpr.edu.br,778154463,included,1
+2026-11-29T19:05:58.105Z,1720060,valterjunior@alunos.utfpr.edu.br,778154308,included,1
+2026-11-29T19:05:59.008Z,1720060,valterjunior@alunos.utfpr.edu.br,778154197,included,1
+2026-11-29T19:05:59.785Z,1720060,valterjunior@alunos.utfpr.edu.br,778154201,included,1
+2026-11-29T19:06:50.511Z,1720060,valterjunior@alunos.utfpr.edu.br,778154344,included,1
+2026-11-29T19:06:51.597Z,1720060,valterjunior@alunos.utfpr.edu.br,778154305,included,1
+2026-11-29T19:06:52.976Z,1720060,valterjunior@alunos.utfpr.edu.br,778154281,included,1
+2026-11-29T19:06:53.802Z,1720060,valterjunior@alunos.utfpr.edu.br,778154543,included,1
+2026-11-29T19:07:16.470Z,1720060,valterjunior@alunos.utfpr.edu.br,778154513,included,1
+2026-11-29T19:07:22.110Z,1720060,valterjunior@alunos.utfpr.edu.br,778154373,included,1
+2026-11-29T19:07:28.837Z,1720060,valterjunior@alunos.utfpr.edu.br,778154249,included,1
+2026-11-29T19:07:29.648Z,1720060,valterjunior@alunos.utfpr.edu.br,778154294,included,1
+2026-11-29T19:08:16.208Z,1720060,valterjunior@alunos.utfpr.edu.br,778154273,included,1
+2026-11-29T19:08:22.378Z,1720060,valterjunior@alunos.utfpr.edu.br,778154371,included,1
+2026-11-29T19:08:23.274Z,1720060,valterjunior@alunos.utfpr.edu.br,778154562,included,1
+2026-11-29T19:08:24.532Z,1720060,valterjunior@alunos.utfpr.edu.br,778154505,included,1
+2026-11-29T19:09:04.774Z,1720060,valterjunior@alunos.utfpr.edu.br,778154444,included,1
+2026-11-29T19:09:51.689Z,1720060,valterjunior@alunos.utfpr.edu.br,778154296,included,1
+2026-11-29T19:09:58.014Z,1720060,valterjunior@alunos.utfpr.edu.br,778154216,included,1
+2026-11-29T19:10:49.287Z,1720060,valterjunior@alunos.utfpr.edu.br,778154604,included,1
+2026-11-29T19:23:14.531Z,1720081,lucasrennanh@gmail.com,778154197,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:23:19.017Z,1720081,lucasrennanh@gmail.com,778154197,included,1
+2026-11-29T19:23:22.980Z,1720081,lucasrennanh@gmail.com,778154199,included,1
+2026-11-29T19:23:29.639Z,1720081,lucasrennanh@gmail.com,778154199,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T19:23:35.604Z,1720081,lucasrennanh@gmail.com,778154201,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:23:41.142Z,1720081,lucasrennanh@gmail.com,778154210,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T19:23:46.816Z,1720081,lucasrennanh@gmail.com,778154214,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:23:53.117Z,1720081,lucasrennanh@gmail.com,778154216,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:23:58.521Z,1720081,lucasrennanh@gmail.com,778154218,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T19:24:05.221Z,1720081,lucasrennanh@gmail.com,778154219,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:24:10.590Z,1720081,lucasrennanh@gmail.com,778154220,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:24:15.836Z,1720081,lucasrennanh@gmail.com,778154227,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:24:20.685Z,1720081,lucasrennanh@gmail.com,778154239,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:24:25.713Z,1720081,lucasrennanh@gmail.com,778154249,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:24:31.548Z,1720081,lucasrennanh@gmail.com,778154257,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:24:38.644Z,1720081,lucasrennanh@gmail.com,778154258,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T19:24:43.176Z,1720081,lucasrennanh@gmail.com,778154261,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:24:48.384Z,1720081,lucasrennanh@gmail.com,778154273,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:24:53.444Z,1720081,lucasrennanh@gmail.com,778154277,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T19:25:09.910Z,1720081,lucasrennanh@gmail.com,778154280,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:25:21.407Z,1720081,lucasrennanh@gmail.com,778154281,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:25:25.872Z,1720081,lucasrennanh@gmail.com,778154294,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:25:31.357Z,1720081,lucasrennanh@gmail.com,778154296,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:25:38.798Z,1720081,lucasrennanh@gmail.com,778154298,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:25:44.035Z,1720081,lucasrennanh@gmail.com,778154305,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:25:48.787Z,1720081,lucasrennanh@gmail.com,778154306,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:25:54.346Z,1720081,lucasrennanh@gmail.com,778154308,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:26:00.239Z,1720081,lucasrennanh@gmail.com,778154314,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:26:04.579Z,1720081,lucasrennanh@gmail.com,778154315,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:26:10.816Z,1720081,lucasrennanh@gmail.com,778154319,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T19:26:18.859Z,1720081,lucasrennanh@gmail.com,778154344,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:26:24.603Z,1720081,lucasrennanh@gmail.com,778154354,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:26:29.402Z,1720081,lucasrennanh@gmail.com,778154371,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:26:34.804Z,1720081,lucasrennanh@gmail.com,778154373,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:26:39.554Z,1720081,lucasrennanh@gmail.com,778154399,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:26:44.771Z,1720081,lucasrennanh@gmail.com,778154419,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T19:26:50.190Z,1720081,lucasrennanh@gmail.com,778154435,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T19:26:55.094Z,1720081,lucasrennanh@gmail.com,778154444,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:27:05.040Z,1720081,lucasrennanh@gmail.com,778154459,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:27:10.360Z,1720081,lucasrennanh@gmail.com,778154463,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:27:14.630Z,1720081,lucasrennanh@gmail.com,778154505,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:27:20.032Z,1720081,lucasrennanh@gmail.com,778154513,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:27:26.660Z,1720081,lucasrennanh@gmail.com,778154530,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:27:31.680Z,1720081,lucasrennanh@gmail.com,778154543,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:27:36.364Z,1720081,lucasrennanh@gmail.com,778154547,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:27:41.392Z,1720081,lucasrennanh@gmail.com,778154553,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:27:47.170Z,1720081,lucasrennanh@gmail.com,778154555,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:27:48.547Z,1720060,valterjunior@alunos.utfpr.edu.br,778154317,"""__EXR__E9 no disruption/disaster/resilience context""",1
+2026-11-29T19:27:48.557Z,1720060,valterjunior@alunos.utfpr.edu.br,778154317,included,-1
+2026-11-29T19:27:52.991Z,1720081,lucasrennanh@gmail.com,778154562,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:27:56.768Z,1720081,lucasrennanh@gmail.com,778154568,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T19:28:00.988Z,1720081,lucasrennanh@gmail.com,778154570,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:28:04.934Z,1720081,lucasrennanh@gmail.com,778154578,"""__EXR__E8 routing only, no location or network analysis""",deleted
+2026-11-29T19:28:09.638Z,1720081,lucasrennanh@gmail.com,778154604,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:28:14.857Z,1720081,lucasrennanh@gmail.com,778154629,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:28:19.923Z,1720081,lucasrennanh@gmail.com,778154633,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T19:28:23.543Z,1720060,valterjunior@alunos.utfpr.edu.br,778154317,note-30559079,1
+2026-11-29T19:28:26.630Z,1720081,lucasrennanh@gmail.com,778154201,included,1
+2026-11-29T19:28:27.416Z,1720081,lucasrennanh@gmail.com,778154210,included,1
+2026-11-29T19:28:27.989Z,1720081,lucasrennanh@gmail.com,778154214,included,1
+2026-11-29T19:28:28.563Z,1720081,lucasrennanh@gmail.com,778154216,included,1
+2026-11-29T19:28:28.943Z,1720081,lucasrennanh@gmail.com,778154218,included,1
+2026-11-29T19:28:29.307Z,1720081,lucasrennanh@gmail.com,778154219,included,1
+2026-11-29T19:28:29.557Z,1720081,lucasrennanh@gmail.com,778154220,included,1
+2026-11-29T19:28:29.949Z,1720081,lucasrennanh@gmail.com,778154239,included,1
+2026-11-29T19:28:29.959Z,1720081,lucasrennanh@gmail.com,778154227,included,1
+2026-11-29T19:28:30.101Z,1720081,lucasrennanh@gmail.com,778154249,included,1
+2026-11-29T19:28:30.285Z,1720081,lucasrennanh@gmail.com,778154257,included,1
+2026-11-29T19:28:30.477Z,1720081,lucasrennanh@gmail.com,778154258,included,1
+2026-11-29T19:28:30.768Z,1720081,lucasrennanh@gmail.com,778154261,included,1
+2026-11-29T19:28:30.887Z,1720081,lucasrennanh@gmail.com,778154273,included,1
+2026-11-29T19:28:31.078Z,1720081,lucasrennanh@gmail.com,778154277,included,1
+2026-11-29T19:28:31.263Z,1720081,lucasrennanh@gmail.com,778154280,included,1
+2026-11-29T19:28:31.456Z,1720081,lucasrennanh@gmail.com,778154281,included,1
+2026-11-29T19:28:31.651Z,1720081,lucasrennanh@gmail.com,778154294,included,1
+2026-11-29T19:28:31.960Z,1720081,lucasrennanh@gmail.com,778154296,included,1
+2026-11-29T19:28:32.170Z,1720081,lucasrennanh@gmail.com,778154298,included,1
+2026-11-29T19:28:32.779Z,1720081,lucasrennanh@gmail.com,778154305,included,1
+2026-11-29T19:28:33.035Z,1720081,lucasrennanh@gmail.com,778154306,included,1
+2026-11-29T19:28:33.212Z,1720081,lucasrennanh@gmail.com,778154308,included,1
+2026-11-29T19:28:33.493Z,1720081,lucasrennanh@gmail.com,778154314,included,1
+2026-11-29T19:28:33.711Z,1720081,lucasrennanh@gmail.com,778154315,included,1
+2026-11-29T19:28:33.893Z,1720081,lucasrennanh@gmail.com,778154319,included,1
+2026-11-29T19:28:34.179Z,1720081,lucasrennanh@gmail.com,778154344,included,1
+2026-11-29T19:28:34.320Z,1720081,lucasrennanh@gmail.com,778154354,included,1
+2026-11-29T19:28:34.527Z,1720081,lucasrennanh@gmail.com,778154371,included,1
+2026-11-29T19:28:34.812Z,1720081,lucasrennanh@gmail.com,778154373,included,1
+2026-11-29T19:28:34.964Z,1720081,lucasrennanh@gmail.com,778154399,included,1
+2026-11-29T19:28:35.142Z,1720081,lucasrennanh@gmail.com,778154419,included,1
+2026-11-29T19:28:35.418Z,1720081,lucasrennanh@gmail.com,778154435,included,1
+2026-11-29T19:28:35.597Z,1720081,lucasrennanh@gmail.com,778154444,included,1
+2026-11-29T19:28:35.883Z,1720081,lucasrennanh@gmail.com,778154459,included,1
+2026-11-29T19:28:36.048Z,1720081,lucasrennanh@gmail.com,778154463,included,1
+2026-11-29T19:28:36.211Z,1720081,lucasrennanh@gmail.com,778154505,included,1
+2026-11-29T19:28:36.438Z,1720081,lucasrennanh@gmail.com,778154513,included,1
+2026-11-29T19:28:36.658Z,1720081,lucasrennanh@gmail.com,778154530,included,1
+2026-11-29T19:28:36.915Z,1720081,lucasrennanh@gmail.com,778154543,included,1
+2026-11-29T19:28:37.161Z,1720081,lucasrennanh@gmail.com,778154547,included,1
+2026-11-29T19:28:37.224Z,1720081,lucasrennanh@gmail.com,778154553,included,1
+2026-11-29T19:28:37.512Z,1720081,lucasrennanh@gmail.com,778154555,included,1
+2026-11-29T19:28:37.659Z,1720081,lucasrennanh@gmail.com,778154562,included,1
+2026-11-29T19:28:37.788Z,1720081,lucasrennanh@gmail.com,778154568,included,1
+2026-11-29T19:28:38.002Z,1720081,lucasrennanh@gmail.com,778154570,included,1
+2026-11-29T19:28:38.198Z,1720081,lucasrennanh@gmail.com,778154578,included,1
+2026-11-29T19:28:38.427Z,1720081,lucasrennanh@gmail.com,778154604,included,1
+2026-11-29T19:28:38.605Z,1720081,lucasrennanh@gmail.com,778154629,included,1
+2026-11-29T19:28:38.800Z,1720081,lucasrennanh@gmail.com,778154633,included,1
+2026-11-29T19:28:53.026Z,1720060,valterjunior@alunos.utfpr.edu.br,778154351,"""__EXR__E8 routing only, no location or network analysis""",1
+2026-11-29T19:28:53.035Z,1720060,valterjunior@alunos.utfpr.edu.br,778154351,included,-1
+2026-11-29T19:29:04.800Z,1720060,valterjunior@alunos.utfpr.edu.br,778154431,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T19:29:04.809Z,1720060,valterjunior@alunos.utfpr.edu.br,778154431,included,-1
+2026-11-29T19:29:14.803Z,1720060,valterjunior@alunos.utfpr.edu.br,778154542,"""__EXR__E1 other mode or infrastructure""",1
+2026-11-29T19:29:14.814Z,1720060,valterjunior@alunos.utfpr.edu.br,778154542,included,-1
+2026-11-29T19:29:23.156Z,1720060,valterjunior@alunos.utfpr.edu.br,778154469,included,1
+2026-11-29T19:29:24.633Z,1720060,valterjunior@alunos.utfpr.edu.br,778154443,included,1
+2026-11-29T19:30:30.220Z,1720060,valterjunior@alunos.utfpr.edu.br,778154383,"""__EXR__E9 no disruption/disaster/resilience context""",1
+2026-11-29T19:30:30.244Z,1720060,valterjunior@alunos.utfpr.edu.br,778154383,included,-1
+2026-11-29T19:30:35.369Z,1720060,valterjunior@alunos.utfpr.edu.br,778154438,"""__EXR__E9 no disruption/disaster/resilience context""",1
+2026-11-29T19:30:35.414Z,1720060,valterjunior@alunos.utfpr.edu.br,778154438,included,-1
+2026-11-29T19:30:55.900Z,1720060,valterjunior@alunos.utfpr.edu.br,778154474,"""__EXR__Off-topic: I1/I2 not met""",1
+2026-11-29T19:30:55.907Z,1720060,valterjunior@alunos.utfpr.edu.br,778154474,included,-1
+2026-11-29T19:31:08.618Z,1720060,valterjunior@alunos.utfpr.edu.br,778154406,"""__EXR__E9 no disruption/disaster/resilience context""",1
+2026-11-29T19:31:08.626Z,1720060,valterjunior@alunos.utfpr.edu.br,778154406,included,-1
+2026-11-29T19:31:15.208Z,1720060,valterjunior@alunos.utfpr.edu.br,778154293,"""__EXR__E9 no disruption/disaster/resilience context""",1
+2026-11-29T19:31:15.216Z,1720060,valterjunior@alunos.utfpr.edu.br,778154293,included,-1
+2026-11-29T19:50:09.320Z,1720081,lucasrennanh@gmail.com,778154253,included,1
+2026-11-29T19:50:09.605Z,1720081,lucasrennanh@gmail.com,778154253,"""__EXR__Off-topic: I1/I2 not met""",deleted
+2026-11-29T20:16:36.108Z,1720060,valterjunior@alunos.utfpr.edu.br,778154254,"""GOLD""",1
+2026-11-29T20:17:32.778Z,1720060,valterjunior@alunos.utfpr.edu.br,778154535,"""GOLD""",1

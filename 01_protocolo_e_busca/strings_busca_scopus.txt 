@@ -1,0 +1,33 @@
+( TITLE-ABS-KEY ( ( "road network*"OR "transport*
+network*"OR "transport* system*"OR "transport*
+infrastructure*"OR "highway network*"OR "network damage"OR
+"network failure*"OR "link failure*") AND ( resilien*
+OR vulnerab* OR disrupt* OR disaster* OR earthquake*
+OR damage OR restoration ) AND ( "facility location"OR
+"location problem*"OR "location design"OR "p-median"OR
+"p-center"OR "covering location"OR "maximal covering"OR
+"pre-positioning"OR prepositioning OR "humanitarian
+logistics"OR "emergency facilit*"OR "shelter location"OR
+"depot location") ) OR ( TITLE ( ( "road network*"OR
+"transport* network*"OR "transport* system*"OR "transport*
+resilien*"OR "transport* vulnerab*"OR "highway network*")
+AND ( resilien* OR vulnerab* OR disaster* OR failure* )
+) AND ( TITLE ( optimi* OR maximi* OR "graph theor*"OR
+topolog* OR connectivity OR centralit* OR betweenness OR
+importance OR "critical link*"OR accessibility OR review*
+OR discussion OR survey OR "state of the art") OR DOCTYPE (
+re ) ) ) OR ( TITLE ( ( "facility location"OR "p-median"OR
+"p-center"OR "location design"OR "location problem*")
+AND ( reliab* OR disrupt* OR failure* OR damage* ) )
+AND TITLE-ABS-KEY ( network* OR transport* ) ) ) AND NOT
+TITLE ( metro OR subway OR rail* OR airline* OR aviation
+OR airport* OR maritime OR shipping OR "power grid*"OR
+"power system*"OR "water distribution"OR "supply chain*"OR
+"intelligent transport*"OR multimodal OR "multi-modal"OR
+passenger* OR "public transport*"OR bus OR cascading OR
+hub OR "hub location"OR wireless OR sensor* ) AND NOT
+TITLE-ABS-KEY ( "vulnerable road user*"OR "road safety"OR
+"traffic safety") AND DOCTYPE ( ar OR re ) AND LANGUAGE (
+english ) AND NOT SUBJAREA ( MEDI OR BIOC OR PHAR OR IMMU
+OR NEUR OR NURS OR DENT OR VETE OR HEAL OR AGRI OR ARTS OR
+CHEM OR PSYC )
